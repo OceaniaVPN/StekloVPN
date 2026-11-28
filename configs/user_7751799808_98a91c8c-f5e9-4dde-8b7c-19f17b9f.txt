@@ -1,0 +1,7 @@
+#profile-title: AntiGlushilki
+#profile-update-interval: 4
+#subscription-userinfo: upload=0; download=0; total=536870912000; expire=3.4440586325673074e+57
+#profile-web-page-url: AntiGlushAdmin
+#announce: Поддержка: @AntiGlushAdmin Telegram
+#x-expire-days-total: 3.986178972878828e+52
+#x-expire-ts: 3.4440586325673074e+57
