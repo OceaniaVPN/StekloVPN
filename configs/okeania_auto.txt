@@ -194,499 +194,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "135.126.21.141",
-              "port": 47443,
-              "users": [
-                {
-                  "id": "976f82d9-0e6b-40ed-9c09-cafd06c4bc98",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "tg.mech-pro.online",
-            "fingerprint": "firefox",
-            "publicKey": "2-l612CTVIhib8m5qtGe1cFB1r9ob8K9ZONMKxy6vn8",
-            "shortId": "73c41be2"
-          }
-        },
-        "tag": "proxy-0"
-      },
-      {
-        "tag": "direct",
-        "protocol": "freedom"
-      },
-      {
-        "tag": "block",
-        "protocol": "blackhole"
-      }
-    ],
-    "burstObservatory": {
-      "pingConfig": {
-        "timeout": "3s",
-        "interval": "5m",
-        "sampling": 1,
-        "destination": "http://www.gstatic.com/generate_204"
-      },
-      "subjectSelector": [
-        "proxy-0"
-      ]
-    },
-    "remarks": "🇩🇪 Германия | 🔗 Каскад",
-    "meta": {
-      "description": "Оптимизирован"
-    }
-  },
-  {
-    "dns": {
-      "servers": [
-        "1.1.1.1",
-        "8.8.8.8",
-        "77.88.8.8"
-      ],
-      "queryStrategy": "UseIP"
-    },
-    "routing": {
-      "rules": [
-        {
-          "type": "field",
-          "protocol": [
-            "quic"
-          ],
-          "outboundTag": "block"
-        },
-        {
-          "type": "field",
-          "protocol": [
-            "bittorrent"
-          ],
-          "outboundTag": "block"
-        },
-        {
-          "type": "field",
-          "domain": [
-            "regexp:(^|\\.)ru$",
-            "regexp:(^|\\.)su$",
-            "regexp:(^|\\.)xn--p1ai$",
-            "yandex.ru",
-            "ya.ru",
-            "yandex.net",
-            "yandex.org",
-            "yandex.com",
-            "kinopoisk.ru",
-            "vk.com",
-            "vk.ru",
-            "vk.me",
-            "vkvideo.ru",
-            "mail.ru",
-            "ok.ru",
-            "sberbank.ru",
-            "sber.ru",
-            "tinkoff.ru",
-            "tcsbank.ru",
-            "avito.ru",
-            "youla.ru",
-            "auto.ru",
-            "drom.ru",
-            "drive2.ru",
-            "wildberries.ru",
-            "wb.ru",
-            "ozon.ru",
-            "ozon.travel",
-            "lamoda.ru",
-            "cdek.ru",
-            "boxberry.ru",
-            "pochta.ru",
-            "russianpost.ru",
-            "rutube.ru",
-            "dzen.ru",
-            "smotrim.ru",
-            "matchtv.ru",
-            "rbc.ru",
-            "ria.ru",
-            "tass.ru",
-            "interfax.ru",
-            "vedomosti.ru",
-            "kommersant.ru",
-            "lenta.ru",
-            "rambler.ru",
-            "gazeta.ru",
-            "mk.ru",
-            "kp.ru",
-            "aif.ru",
-            "iz.ru",
-            "cnews.ru",
-            "habr.com",
-            "pikabu.ru",
-            "vc.ru",
-            "dtf.ru",
-            "gosuslugi.ru",
-            "uslugi.ru",
-            "nalog.ru",
-            "gov.ru",
-            "mil.ru",
-            "edu.ru",
-            "mos.ru",
-            "spb.ru",
-            "mo.ru",
-            "reg.ru",
-            "my.games",
-            "mirtesen.ru",
-            "vseinstrumenti.ru",
-            "citilink.ru",
-            "mvideo.ru",
-            "dns-shop.ru",
-            "sima-land.ru",
-            "s7.ru",
-            "aeroflot.ru",
-            "pobeda.aero",
-            "utair.ru",
-            "uralairlines.ru",
-            "smartavia.com",
-            "rossiya-airlines.com"
-          ],
-          "outboundTag": "direct"
-        },
-        {
-          "type": "field",
-          "ip": [
-            "0.0.0.0/8",
-            "10.0.0.0/8",
-            "100.64.0.0/10",
-            "127.0.0.0/8",
-            "169.254.0.0/16",
-            "172.16.0.0/12",
-            "192.0.0.0/24",
-            "192.0.2.0/24",
-            "192.168.0.0/16",
-            "198.18.0.0/15",
-            "198.51.100.0/24",
-            "203.0.113.0/24",
-            "224.0.0.0/4",
-            "240.0.0.0/4",
-            "255.255.255.255/32",
-            "::/128",
-            "::1/128",
-            "64:ff9b::/96",
-            "64:ff9b:1::/48",
-            "100::/64",
-            "2001::/32",
-            "2001:20::/28",
-            "2001:db8::/32",
-            "2002::/16",
-            "fc00::/7",
-            "fe80::/10",
-            "ff00::/8"
-          ],
-          "outboundTag": "direct"
-        },
-        {
-          "type": "field",
-          "network": "tcp,udp",
-          "outboundTag": "proxy-0"
-        }
-      ],
-      "domainMatcher": "hybrid",
-      "domainStrategy": "IPIfNonMatch"
-    },
-    "inbounds": [
-      {
-        "tag": "socks",
-        "port": 10808,
-        "listen": "127.0.0.1",
-        "protocol": "socks",
-        "settings": {
-          "udp": true,
-          "auth": "noauth"
-        },
-        "sniffing": {
-          "enabled": true,
-          "routeOnly": false,
-          "destOverride": [
-            "http",
-            "tls"
-          ]
-        }
-      },
-      {
-        "tag": "http",
-        "port": 10809,
-        "listen": "127.0.0.1",
-        "protocol": "http",
-        "settings": {
-          "allowTransparent": false
-        },
-        "sniffing": {
-          "enabled": true,
-          "routeOnly": false,
-          "destOverride": [
-            "http",
-            "tls"
-          ]
-        }
-      }
-    ],
-    "outbounds": [
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "83.243.86.215",
-              "port": 8443,
-              "users": [
-                {
-                  "id": "c53ea5e9-ed8b-4990-805d-7f1d6451426c",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "durov.sky-vault.top",
-            "fingerprint": "firefox",
-            "publicKey": "fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI",
-            "shortId": "3cbc3d737fb9c4af"
-          }
-        },
-        "tag": "proxy-0"
-      },
-      {
-        "tag": "direct",
-        "protocol": "freedom"
-      },
-      {
-        "tag": "block",
-        "protocol": "blackhole"
-      }
-    ],
-    "burstObservatory": {
-      "pingConfig": {
-        "timeout": "3s",
-        "interval": "5m",
-        "sampling": 1,
-        "destination": "http://www.gstatic.com/generate_204"
-      },
-      "subjectSelector": [
-        "proxy-0"
-      ]
-    },
-    "remarks": "🇫🇷 Франция | 🔗 Каскад",
-    "meta": {
-      "description": "Оптимизирован"
-    }
-  },
-  {
-    "dns": {
-      "servers": [
-        "1.1.1.1",
-        "8.8.8.8",
-        "77.88.8.8"
-      ],
-      "queryStrategy": "UseIP"
-    },
-    "routing": {
-      "rules": [
-        {
-          "type": "field",
-          "protocol": [
-            "quic"
-          ],
-          "outboundTag": "block"
-        },
-        {
-          "type": "field",
-          "protocol": [
-            "bittorrent"
-          ],
-          "outboundTag": "block"
-        },
-        {
-          "type": "field",
-          "domain": [
-            "regexp:(^|\\.)ru$",
-            "regexp:(^|\\.)su$",
-            "regexp:(^|\\.)xn--p1ai$",
-            "yandex.ru",
-            "ya.ru",
-            "yandex.net",
-            "yandex.org",
-            "yandex.com",
-            "kinopoisk.ru",
-            "vk.com",
-            "vk.ru",
-            "vk.me",
-            "vkvideo.ru",
-            "mail.ru",
-            "ok.ru",
-            "sberbank.ru",
-            "sber.ru",
-            "tinkoff.ru",
-            "tcsbank.ru",
-            "avito.ru",
-            "youla.ru",
-            "auto.ru",
-            "drom.ru",
-            "drive2.ru",
-            "wildberries.ru",
-            "wb.ru",
-            "ozon.ru",
-            "ozon.travel",
-            "lamoda.ru",
-            "cdek.ru",
-            "boxberry.ru",
-            "pochta.ru",
-            "russianpost.ru",
-            "rutube.ru",
-            "dzen.ru",
-            "smotrim.ru",
-            "matchtv.ru",
-            "rbc.ru",
-            "ria.ru",
-            "tass.ru",
-            "interfax.ru",
-            "vedomosti.ru",
-            "kommersant.ru",
-            "lenta.ru",
-            "rambler.ru",
-            "gazeta.ru",
-            "mk.ru",
-            "kp.ru",
-            "aif.ru",
-            "iz.ru",
-            "cnews.ru",
-            "habr.com",
-            "pikabu.ru",
-            "vc.ru",
-            "dtf.ru",
-            "gosuslugi.ru",
-            "uslugi.ru",
-            "nalog.ru",
-            "gov.ru",
-            "mil.ru",
-            "edu.ru",
-            "mos.ru",
-            "spb.ru",
-            "mo.ru",
-            "reg.ru",
-            "my.games",
-            "mirtesen.ru",
-            "vseinstrumenti.ru",
-            "citilink.ru",
-            "mvideo.ru",
-            "dns-shop.ru",
-            "sima-land.ru",
-            "s7.ru",
-            "aeroflot.ru",
-            "pobeda.aero",
-            "utair.ru",
-            "uralairlines.ru",
-            "smartavia.com",
-            "rossiya-airlines.com"
-          ],
-          "outboundTag": "direct"
-        },
-        {
-          "type": "field",
-          "ip": [
-            "0.0.0.0/8",
-            "10.0.0.0/8",
-            "100.64.0.0/10",
-            "127.0.0.0/8",
-            "169.254.0.0/16",
-            "172.16.0.0/12",
-            "192.0.0.0/24",
-            "192.0.2.0/24",
-            "192.168.0.0/16",
-            "198.18.0.0/15",
-            "198.51.100.0/24",
-            "203.0.113.0/24",
-            "224.0.0.0/4",
-            "240.0.0.0/4",
-            "255.255.255.255/32",
-            "::/128",
-            "::1/128",
-            "64:ff9b::/96",
-            "64:ff9b:1::/48",
-            "100::/64",
-            "2001::/32",
-            "2001:20::/28",
-            "2001:db8::/32",
-            "2002::/16",
-            "fc00::/7",
-            "fe80::/10",
-            "ff00::/8"
-          ],
-          "outboundTag": "direct"
-        },
-        {
-          "type": "field",
-          "network": "tcp,udp",
-          "outboundTag": "proxy-0"
-        }
-      ],
-      "domainMatcher": "hybrid",
-      "domainStrategy": "IPIfNonMatch"
-    },
-    "inbounds": [
-      {
-        "tag": "socks",
-        "port": 10808,
-        "listen": "127.0.0.1",
-        "protocol": "socks",
-        "settings": {
-          "udp": true,
-          "auth": "noauth"
-        },
-        "sniffing": {
-          "enabled": true,
-          "routeOnly": false,
-          "destOverride": [
-            "http",
-            "tls"
-          ]
-        }
-      },
-      {
-        "tag": "http",
-        "port": 10809,
-        "listen": "127.0.0.1",
-        "protocol": "http",
-        "settings": {
-          "allowTransparent": false
-        },
-        "sniffing": {
-          "enabled": true,
-          "routeOnly": false,
-          "destOverride": [
-            "http",
-            "tls"
-          ]
-        }
-      }
-    ],
-    "outbounds": [
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "45.15.161.5",
+              "address": "189.74.116.11",
               "port": 443,
               "users": [
                 {
-                  "id": "018cc321-b683-400c-84df-9f94fc14e44f",
+                  "id": "25a567dd-a86b-4411-af3b-829e2b26956a",
                   "encryption": "none",
                   "flow": "xtls-rprx-vision"
                 }
@@ -698,504 +210,10 @@
           "network": "tcp",
           "security": "reality",
           "realitySettings": {
-            "serverName": "c3f5cb9e.fi23.h1clayd.shop",
+            "serverName": "api.mediatropa.cc",
             "fingerprint": "firefox",
-            "publicKey": "IPe3TKJ84tWTMFnJH2ZtO93O_F548wzGKcs2Q00aCn4",
-            "shortId": "aaf5efcafe9a1b1e"
-          }
-        },
-        "tag": "proxy-0"
-      },
-      {
-        "tag": "direct",
-        "protocol": "freedom"
-      },
-      {
-        "tag": "block",
-        "protocol": "blackhole"
-      }
-    ],
-    "burstObservatory": {
-      "pingConfig": {
-        "timeout": "3s",
-        "interval": "5m",
-        "sampling": 1,
-        "destination": "http://www.gstatic.com/generate_204"
-      },
-      "subjectSelector": [
-        "proxy-0"
-      ]
-    },
-    "remarks": "🇺🇸 США | 🔗 Каскад",
-    "meta": {
-      "description": "Оптимизирован"
-    }
-  },
-  {
-    "dns": {
-      "servers": [
-        "1.1.1.1",
-        "8.8.8.8",
-        "77.88.8.8"
-      ],
-      "queryStrategy": "UseIP"
-    },
-    "routing": {
-      "rules": [
-        {
-          "type": "field",
-          "protocol": [
-            "quic"
-          ],
-          "outboundTag": "block"
-        },
-        {
-          "type": "field",
-          "protocol": [
-            "bittorrent"
-          ],
-          "outboundTag": "block"
-        },
-        {
-          "type": "field",
-          "domain": [
-            "regexp:(^|\\.)ru$",
-            "regexp:(^|\\.)su$",
-            "regexp:(^|\\.)xn--p1ai$",
-            "yandex.ru",
-            "ya.ru",
-            "yandex.net",
-            "yandex.org",
-            "yandex.com",
-            "kinopoisk.ru",
-            "vk.com",
-            "vk.ru",
-            "vk.me",
-            "vkvideo.ru",
-            "mail.ru",
-            "ok.ru",
-            "sberbank.ru",
-            "sber.ru",
-            "tinkoff.ru",
-            "tcsbank.ru",
-            "avito.ru",
-            "youla.ru",
-            "auto.ru",
-            "drom.ru",
-            "drive2.ru",
-            "wildberries.ru",
-            "wb.ru",
-            "ozon.ru",
-            "ozon.travel",
-            "lamoda.ru",
-            "cdek.ru",
-            "boxberry.ru",
-            "pochta.ru",
-            "russianpost.ru",
-            "rutube.ru",
-            "dzen.ru",
-            "smotrim.ru",
-            "matchtv.ru",
-            "rbc.ru",
-            "ria.ru",
-            "tass.ru",
-            "interfax.ru",
-            "vedomosti.ru",
-            "kommersant.ru",
-            "lenta.ru",
-            "rambler.ru",
-            "gazeta.ru",
-            "mk.ru",
-            "kp.ru",
-            "aif.ru",
-            "iz.ru",
-            "cnews.ru",
-            "habr.com",
-            "pikabu.ru",
-            "vc.ru",
-            "dtf.ru",
-            "gosuslugi.ru",
-            "uslugi.ru",
-            "nalog.ru",
-            "gov.ru",
-            "mil.ru",
-            "edu.ru",
-            "mos.ru",
-            "spb.ru",
-            "mo.ru",
-            "reg.ru",
-            "my.games",
-            "mirtesen.ru",
-            "vseinstrumenti.ru",
-            "citilink.ru",
-            "mvideo.ru",
-            "dns-shop.ru",
-            "sima-land.ru",
-            "s7.ru",
-            "aeroflot.ru",
-            "pobeda.aero",
-            "utair.ru",
-            "uralairlines.ru",
-            "smartavia.com",
-            "rossiya-airlines.com"
-          ],
-          "outboundTag": "direct"
-        },
-        {
-          "type": "field",
-          "ip": [
-            "0.0.0.0/8",
-            "10.0.0.0/8",
-            "100.64.0.0/10",
-            "127.0.0.0/8",
-            "169.254.0.0/16",
-            "172.16.0.0/12",
-            "192.0.0.0/24",
-            "192.0.2.0/24",
-            "192.168.0.0/16",
-            "198.18.0.0/15",
-            "198.51.100.0/24",
-            "203.0.113.0/24",
-            "224.0.0.0/4",
-            "240.0.0.0/4",
-            "255.255.255.255/32",
-            "::/128",
-            "::1/128",
-            "64:ff9b::/96",
-            "64:ff9b:1::/48",
-            "100::/64",
-            "2001::/32",
-            "2001:20::/28",
-            "2001:db8::/32",
-            "2002::/16",
-            "fc00::/7",
-            "fe80::/10",
-            "ff00::/8"
-          ],
-          "outboundTag": "direct"
-        },
-        {
-          "type": "field",
-          "network": "tcp,udp",
-          "outboundTag": "proxy-0"
-        }
-      ],
-      "domainMatcher": "hybrid",
-      "domainStrategy": "IPIfNonMatch"
-    },
-    "inbounds": [
-      {
-        "tag": "socks",
-        "port": 10808,
-        "listen": "127.0.0.1",
-        "protocol": "socks",
-        "settings": {
-          "udp": true,
-          "auth": "noauth"
-        },
-        "sniffing": {
-          "enabled": true,
-          "routeOnly": false,
-          "destOverride": [
-            "http",
-            "tls"
-          ]
-        }
-      },
-      {
-        "tag": "http",
-        "port": 10809,
-        "listen": "127.0.0.1",
-        "protocol": "http",
-        "settings": {
-          "allowTransparent": false
-        },
-        "sniffing": {
-          "enabled": true,
-          "routeOnly": false,
-          "destOverride": [
-            "http",
-            "tls"
-          ]
-        }
-      }
-    ],
-    "outbounds": [
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "45.15.169.84",
-              "port": 777,
-              "users": [
-                {
-                  "id": "c086ebf9-79b8-4da8-aaf0-3d243dc945ee",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "grpc",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "it.nvidia.com",
-            "fingerprint": "firefox",
-            "publicKey": "kuU6kCQnPZSnNxA2oAy3tBwE3puma1NOSAsrH-DiJmo",
-            "shortId": "06c60aeaf70291"
-          },
-          "grpcSettings": {
-            "serviceName": "",
-            "multiMode": false
-          }
-        },
-        "tag": "proxy-0"
-      },
-      {
-        "tag": "direct",
-        "protocol": "freedom"
-      },
-      {
-        "tag": "block",
-        "protocol": "blackhole"
-      }
-    ],
-    "burstObservatory": {
-      "pingConfig": {
-        "timeout": "3s",
-        "interval": "5m",
-        "sampling": 1,
-        "destination": "http://www.gstatic.com/generate_204"
-      },
-      "subjectSelector": [
-        "proxy-0"
-      ]
-    },
-    "remarks": "🇱🇮 Лихтенштейн",
-    "meta": {
-      "description": "Оптимизирован"
-    }
-  },
-  {
-    "dns": {
-      "servers": [
-        "1.1.1.1",
-        "8.8.8.8",
-        "77.88.8.8"
-      ],
-      "queryStrategy": "UseIP"
-    },
-    "routing": {
-      "rules": [
-        {
-          "type": "field",
-          "protocol": [
-            "quic"
-          ],
-          "outboundTag": "block"
-        },
-        {
-          "type": "field",
-          "protocol": [
-            "bittorrent"
-          ],
-          "outboundTag": "block"
-        },
-        {
-          "type": "field",
-          "domain": [
-            "regexp:(^|\\.)ru$",
-            "regexp:(^|\\.)su$",
-            "regexp:(^|\\.)xn--p1ai$",
-            "yandex.ru",
-            "ya.ru",
-            "yandex.net",
-            "yandex.org",
-            "yandex.com",
-            "kinopoisk.ru",
-            "vk.com",
-            "vk.ru",
-            "vk.me",
-            "vkvideo.ru",
-            "mail.ru",
-            "ok.ru",
-            "sberbank.ru",
-            "sber.ru",
-            "tinkoff.ru",
-            "tcsbank.ru",
-            "avito.ru",
-            "youla.ru",
-            "auto.ru",
-            "drom.ru",
-            "drive2.ru",
-            "wildberries.ru",
-            "wb.ru",
-            "ozon.ru",
-            "ozon.travel",
-            "lamoda.ru",
-            "cdek.ru",
-            "boxberry.ru",
-            "pochta.ru",
-            "russianpost.ru",
-            "rutube.ru",
-            "dzen.ru",
-            "smotrim.ru",
-            "matchtv.ru",
-            "rbc.ru",
-            "ria.ru",
-            "tass.ru",
-            "interfax.ru",
-            "vedomosti.ru",
-            "kommersant.ru",
-            "lenta.ru",
-            "rambler.ru",
-            "gazeta.ru",
-            "mk.ru",
-            "kp.ru",
-            "aif.ru",
-            "iz.ru",
-            "cnews.ru",
-            "habr.com",
-            "pikabu.ru",
-            "vc.ru",
-            "dtf.ru",
-            "gosuslugi.ru",
-            "uslugi.ru",
-            "nalog.ru",
-            "gov.ru",
-            "mil.ru",
-            "edu.ru",
-            "mos.ru",
-            "spb.ru",
-            "mo.ru",
-            "reg.ru",
-            "my.games",
-            "mirtesen.ru",
-            "vseinstrumenti.ru",
-            "citilink.ru",
-            "mvideo.ru",
-            "dns-shop.ru",
-            "sima-land.ru",
-            "s7.ru",
-            "aeroflot.ru",
-            "pobeda.aero",
-            "utair.ru",
-            "uralairlines.ru",
-            "smartavia.com",
-            "rossiya-airlines.com"
-          ],
-          "outboundTag": "direct"
-        },
-        {
-          "type": "field",
-          "ip": [
-            "0.0.0.0/8",
-            "10.0.0.0/8",
-            "100.64.0.0/10",
-            "127.0.0.0/8",
-            "169.254.0.0/16",
-            "172.16.0.0/12",
-            "192.0.0.0/24",
-            "192.0.2.0/24",
-            "192.168.0.0/16",
-            "198.18.0.0/15",
-            "198.51.100.0/24",
-            "203.0.113.0/24",
-            "224.0.0.0/4",
-            "240.0.0.0/4",
-            "255.255.255.255/32",
-            "::/128",
-            "::1/128",
-            "64:ff9b::/96",
-            "64:ff9b:1::/48",
-            "100::/64",
-            "2001::/32",
-            "2001:20::/28",
-            "2001:db8::/32",
-            "2002::/16",
-            "fc00::/7",
-            "fe80::/10",
-            "ff00::/8"
-          ],
-          "outboundTag": "direct"
-        },
-        {
-          "type": "field",
-          "network": "tcp,udp",
-          "outboundTag": "proxy-0"
-        }
-      ],
-      "domainMatcher": "hybrid",
-      "domainStrategy": "IPIfNonMatch"
-    },
-    "inbounds": [
-      {
-        "tag": "socks",
-        "port": 10808,
-        "listen": "127.0.0.1",
-        "protocol": "socks",
-        "settings": {
-          "udp": true,
-          "auth": "noauth"
-        },
-        "sniffing": {
-          "enabled": true,
-          "routeOnly": false,
-          "destOverride": [
-            "http",
-            "tls"
-          ]
-        }
-      },
-      {
-        "tag": "http",
-        "port": 10809,
-        "listen": "127.0.0.1",
-        "protocol": "http",
-        "settings": {
-          "allowTransparent": false
-        },
-        "sniffing": {
-          "enabled": true,
-          "routeOnly": false,
-          "destOverride": [
-            "http",
-            "tls"
-          ]
-        }
-      }
-    ],
-    "outbounds": [
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "72.56.69.70",
-              "port": 443,
-              "users": [
-                {
-                  "id": "00799b08-1090-4ed3-bec0-0fa26816a703",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "xhttp",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "plaksa.bootless.ru"
-          },
-          "xhttpSettings": {
-            "mode": "auto",
-            "path": "/api/v2/stream",
-            "extra": {
-              "noSSEHeader": false
-            }
+            "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
+            "shortId": "a8"
           }
         },
         "tag": "proxy-0"
@@ -1420,13 +438,12 @@
         "settings": {
           "vnext": [
             {
-              "address": "89.37.192.226",
-              "port": 443,
+              "address": "62.238.79.145",
+              "port": 8084,
               "users": [
                 {
-                  "id": "5a9af404-4b34-4f21-a6b3-5cf506579722",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
+                  "id": "c2fef02f-323b-41dc-94a4-445a01faa77b",
+                  "encryption": "none"
                 }
               ]
             }
@@ -1436,10 +453,10 @@
           "network": "tcp",
           "security": "reality",
           "realitySettings": {
-            "serverName": "rum-prsv-forum-reverse.keno.su",
+            "serverName": "www.tgju.org",
             "fingerprint": "firefox",
-            "publicKey": "YW3XTkK7iRW2W7UQJygEu0IiSnxTOHjcVe6qG_-l-SM",
-            "shortId": "a1b2c3d4e5f60718"
+            "publicKey": "hcTBXqeKZNE0cnfZRpRgaksOtytez98BEoT07JPloSU",
+            "shortId": "e3ed291a7f5cadb5"
           }
         },
         "tag": "proxy-0"
@@ -1464,7 +481,7 @@
         "proxy-0"
       ]
     },
-    "remarks": "🇷🇴 Румыния",
+    "remarks": "🇫🇮 Финляндия | 🔗 Каскад",
     "meta": {
       "description": "Оптимизирован"
     }
@@ -1663,19 +680,18 @@
         "protocol": "hysteria",
         "settings": {
           "version": 2,
-          "address": "85.117.240.253",
-          "port": 25043
+          "address": "189.74.114.49",
+          "port": 54183
         },
         "streamSettings": {
           "network": "hysteria",
           "security": "tls",
           "tlsSettings": {
-            "serverName": "b1636ft.us17.h1clayd.shop",
-            "pinnedPeerCertSha256": "df817af6d3b9bd450c6245173355c87352446f7a670d955568e262f6969724a9"
+            "serverName": "outh.yandex-cloud.org"
           },
           "hysteriaSettings": {
             "version": 2,
-            "auth": "6345ee32-7b62-4584-902d-07cfe588a02e"
+            "auth": "25a567dd-a86b-4411-af3b-829e2b26956a"
           }
         },
         "tag": "proxy-0"
@@ -1700,7 +716,7 @@
         "proxy-0"
       ]
     },
-    "remarks": "🇺🇸 США | 🔗 Каскад",
+    "remarks": "🇳🇱 Нидерланды | 🔗 Каскад",
     "meta": {
       "description": "Оптимизирован"
     }
@@ -1900,11 +916,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "83.141.73.90",
-              "port": 443,
+              "address": "185.226.94.207",
+              "port": 8443,
               "users": [
                 {
-                  "id": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
+                  "id": "29187105-4fb1-4586-b3d0-a136859afcc9",
                   "encryption": "none",
                   "flow": "xtls-rprx-vision"
                 }
@@ -1914,12 +930,14 @@
         },
         "streamSettings": {
           "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "e293c7t.us6.h1clayd.click",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "gold3.ertebatgoostar.ir",
             "fingerprint": "firefox",
-            "publicKey": "cEapNjAtrnPz_dCSziCJVvXJf2Mq_FtY5UabpQFmI0w",
-            "shortId": "449f801b009f33f4"
+            "alpn": [
+              "h2",
+              "http/1.1"
+            ]
           }
         },
         "tag": "proxy-0"
@@ -1944,7 +962,7 @@
         "proxy-0"
       ]
     },
-    "remarks": "🇺🇸 США | 🔗 Каскад",
+    "remarks": "🇹🇷 Турция",
     "meta": {
       "description": "Оптимизирован"
     }
@@ -2144,11 +1162,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "185.86.145.190",
-              "port": 52831,
+              "address": "94.183.216.250",
+              "port": 443,
               "users": [
                 {
-                  "id": "4045e08e-ca6d-41a8-aed8-46205a4a9217",
+                  "id": "1876a04b-cf9b-4cc5-9cf8-715d57faabf0",
                   "encryption": "none"
                 }
               ]
@@ -2156,42 +1174,16 @@
           ]
         },
         "streamSettings": {
-          "network": "xhttp",
+          "network": "ws",
           "security": "tls",
           "tlsSettings": {
-            "serverName": "origin.mtrxnet.click",
-            "fingerprint": "firefox",
-            "alpn": [
-              "h2",
-              "http/1.1"
-            ]
+            "serverName": "dl1-de1.penguin-easyconnet.ir",
+            "fingerprint": "firefox"
           },
-          "xhttpSettings": {
-            "mode": "stream-up",
-            "host": "origin.mtrxnet.click",
-            "path": "/api/articles/live",
-            "extra": {
-              "headers": {
-                "Accept": "application/vnd.api json, application/json, text/plain, */*",
-                "Accept-Language": "ru-RU,ru;q=0.9",
-                "Cache-Control": "no-cache",
-                "Pragma": "no-cache"
-              },
-              "mode": "stream-up",
-              "serverMaxHeaderBytes": 32768.0,
-              "xPaddingBytes": "48-256",
-              "xPaddingHeader": "X-Rewrite-URL",
-              "xPaddingKey": "q",
-              "xPaddingMethod": "tokenish",
-              "xPaddingObfsMode": true,
-              "xPaddingPlacement": "queryInHeader",
-              "xmux": {
-                "cMaxReuseTimes": "48-128",
-                "hKeepAlivePeriod": 15.0,
-                "hMaxRequestTimes": "480-960",
-                "hMaxReusableSecs": "900-2400",
-                "maxConcurrency": "12-24"
-              }
+          "wsSettings": {
+            "path": "/games/fortnite",
+            "headers": {
+              "Host": "dl1-de1.penguin-easyconnet.ir"
             }
           }
         },
@@ -2417,497 +1409,15 @@
         "settings": {
           "vnext": [
             {
-              "address": "178.72.141.108",
-              "port": 9443,
+              "address": "196.198.111.182",
+              "port": 8443,
               "users": [
                 {
-                  "id": "68d73aae-ed88-4546-becf-32c2104ca77f",
+                  "id": "f121ffc8-f6dc-4728-a871-a05e3f9cf8c5",
                   "encryption": "none",
                   "flow": "xtls-rprx-vision"
                 }
               ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "rumost.overload.ovh",
-            "fingerprint": "firefox",
-            "publicKey": "J5ITJbg5FQFembAfkogKHHQB6DigsFXQxK7xu-QMWUs",
-            "shortId": "a20d3ed244c76426"
-          }
-        },
-        "tag": "proxy-0"
-      },
-      {
-        "tag": "direct",
-        "protocol": "freedom"
-      },
-      {
-        "tag": "block",
-        "protocol": "blackhole"
-      }
-    ],
-    "burstObservatory": {
-      "pingConfig": {
-        "timeout": "3s",
-        "interval": "5m",
-        "sampling": 1,
-        "destination": "http://www.gstatic.com/generate_204"
-      },
-      "subjectSelector": [
-        "proxy-0"
-      ]
-    },
-    "remarks": "🇺🇸 США | 🔗 Каскад",
-    "meta": {
-      "description": "Оптимизирован"
-    }
-  },
-  {
-    "dns": {
-      "servers": [
-        "1.1.1.1",
-        "8.8.8.8",
-        "77.88.8.8"
-      ],
-      "queryStrategy": "UseIP"
-    },
-    "routing": {
-      "rules": [
-        {
-          "type": "field",
-          "protocol": [
-            "quic"
-          ],
-          "outboundTag": "block"
-        },
-        {
-          "type": "field",
-          "protocol": [
-            "bittorrent"
-          ],
-          "outboundTag": "block"
-        },
-        {
-          "type": "field",
-          "domain": [
-            "regexp:(^|\\.)ru$",
-            "regexp:(^|\\.)su$",
-            "regexp:(^|\\.)xn--p1ai$",
-            "yandex.ru",
-            "ya.ru",
-            "yandex.net",
-            "yandex.org",
-            "yandex.com",
-            "kinopoisk.ru",
-            "vk.com",
-            "vk.ru",
-            "vk.me",
-            "vkvideo.ru",
-            "mail.ru",
-            "ok.ru",
-            "sberbank.ru",
-            "sber.ru",
-            "tinkoff.ru",
-            "tcsbank.ru",
-            "avito.ru",
-            "youla.ru",
-            "auto.ru",
-            "drom.ru",
-            "drive2.ru",
-            "wildberries.ru",
-            "wb.ru",
-            "ozon.ru",
-            "ozon.travel",
-            "lamoda.ru",
-            "cdek.ru",
-            "boxberry.ru",
-            "pochta.ru",
-            "russianpost.ru",
-            "rutube.ru",
-            "dzen.ru",
-            "smotrim.ru",
-            "matchtv.ru",
-            "rbc.ru",
-            "ria.ru",
-            "tass.ru",
-            "interfax.ru",
-            "vedomosti.ru",
-            "kommersant.ru",
-            "lenta.ru",
-            "rambler.ru",
-            "gazeta.ru",
-            "mk.ru",
-            "kp.ru",
-            "aif.ru",
-            "iz.ru",
-            "cnews.ru",
-            "habr.com",
-            "pikabu.ru",
-            "vc.ru",
-            "dtf.ru",
-            "gosuslugi.ru",
-            "uslugi.ru",
-            "nalog.ru",
-            "gov.ru",
-            "mil.ru",
-            "edu.ru",
-            "mos.ru",
-            "spb.ru",
-            "mo.ru",
-            "reg.ru",
-            "my.games",
-            "mirtesen.ru",
-            "vseinstrumenti.ru",
-            "citilink.ru",
-            "mvideo.ru",
-            "dns-shop.ru",
-            "sima-land.ru",
-            "s7.ru",
-            "aeroflot.ru",
-            "pobeda.aero",
-            "utair.ru",
-            "uralairlines.ru",
-            "smartavia.com",
-            "rossiya-airlines.com"
-          ],
-          "outboundTag": "direct"
-        },
-        {
-          "type": "field",
-          "ip": [
-            "0.0.0.0/8",
-            "10.0.0.0/8",
-            "100.64.0.0/10",
-            "127.0.0.0/8",
-            "169.254.0.0/16",
-            "172.16.0.0/12",
-            "192.0.0.0/24",
-            "192.0.2.0/24",
-            "192.168.0.0/16",
-            "198.18.0.0/15",
-            "198.51.100.0/24",
-            "203.0.113.0/24",
-            "224.0.0.0/4",
-            "240.0.0.0/4",
-            "255.255.255.255/32",
-            "::/128",
-            "::1/128",
-            "64:ff9b::/96",
-            "64:ff9b:1::/48",
-            "100::/64",
-            "2001::/32",
-            "2001:20::/28",
-            "2001:db8::/32",
-            "2002::/16",
-            "fc00::/7",
-            "fe80::/10",
-            "ff00::/8"
-          ],
-          "outboundTag": "direct"
-        },
-        {
-          "type": "field",
-          "network": "tcp,udp",
-          "outboundTag": "proxy-0"
-        }
-      ],
-      "domainMatcher": "hybrid",
-      "domainStrategy": "IPIfNonMatch"
-    },
-    "inbounds": [
-      {
-        "tag": "socks",
-        "port": 10808,
-        "listen": "127.0.0.1",
-        "protocol": "socks",
-        "settings": {
-          "udp": true,
-          "auth": "noauth"
-        },
-        "sniffing": {
-          "enabled": true,
-          "routeOnly": false,
-          "destOverride": [
-            "http",
-            "tls"
-          ]
-        }
-      },
-      {
-        "tag": "http",
-        "port": 10809,
-        "listen": "127.0.0.1",
-        "protocol": "http",
-        "settings": {
-          "allowTransparent": false
-        },
-        "sniffing": {
-          "enabled": true,
-          "routeOnly": false,
-          "destOverride": [
-            "http",
-            "tls"
-          ]
-        }
-      }
-    ],
-    "outbounds": [
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "78.159.245.252",
-              "port": 2054,
-              "users": [
-                {
-                  "id": "aeba0656-83de-4573-b394-5fd5b99951cf",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "bm1.hat.yachts",
-            "fingerprint": "edge",
-            "publicKey": "GyYuIjccJJRQZM72MGdBQEwGwGR9e0UMNlJxw0sQR2M",
-            "shortId": "38560e0003d69843"
-          }
-        },
-        "tag": "proxy-0"
-      },
-      {
-        "tag": "direct",
-        "protocol": "freedom"
-      },
-      {
-        "tag": "block",
-        "protocol": "blackhole"
-      }
-    ],
-    "burstObservatory": {
-      "pingConfig": {
-        "timeout": "3s",
-        "interval": "5m",
-        "sampling": 1,
-        "destination": "http://www.gstatic.com/generate_204"
-      },
-      "subjectSelector": [
-        "proxy-0"
-      ]
-    },
-    "remarks": "🇬🇧 Великобритания | 🔗 Каскад",
-    "meta": {
-      "description": "Оптимизирован"
-    }
-  },
-  {
-    "dns": {
-      "servers": [
-        "1.1.1.1",
-        "8.8.8.8",
-        "77.88.8.8"
-      ],
-      "queryStrategy": "UseIP"
-    },
-    "routing": {
-      "rules": [
-        {
-          "type": "field",
-          "protocol": [
-            "quic"
-          ],
-          "outboundTag": "block"
-        },
-        {
-          "type": "field",
-          "protocol": [
-            "bittorrent"
-          ],
-          "outboundTag": "block"
-        },
-        {
-          "type": "field",
-          "domain": [
-            "regexp:(^|\\.)ru$",
-            "regexp:(^|\\.)su$",
-            "regexp:(^|\\.)xn--p1ai$",
-            "yandex.ru",
-            "ya.ru",
-            "yandex.net",
-            "yandex.org",
-            "yandex.com",
-            "kinopoisk.ru",
-            "vk.com",
-            "vk.ru",
-            "vk.me",
-            "vkvideo.ru",
-            "mail.ru",
-            "ok.ru",
-            "sberbank.ru",
-            "sber.ru",
-            "tinkoff.ru",
-            "tcsbank.ru",
-            "avito.ru",
-            "youla.ru",
-            "auto.ru",
-            "drom.ru",
-            "drive2.ru",
-            "wildberries.ru",
-            "wb.ru",
-            "ozon.ru",
-            "ozon.travel",
-            "lamoda.ru",
-            "cdek.ru",
-            "boxberry.ru",
-            "pochta.ru",
-            "russianpost.ru",
-            "rutube.ru",
-            "dzen.ru",
-            "smotrim.ru",
-            "matchtv.ru",
-            "rbc.ru",
-            "ria.ru",
-            "tass.ru",
-            "interfax.ru",
-            "vedomosti.ru",
-            "kommersant.ru",
-            "lenta.ru",
-            "rambler.ru",
-            "gazeta.ru",
-            "mk.ru",
-            "kp.ru",
-            "aif.ru",
-            "iz.ru",
-            "cnews.ru",
-            "habr.com",
-            "pikabu.ru",
-            "vc.ru",
-            "dtf.ru",
-            "gosuslugi.ru",
-            "uslugi.ru",
-            "nalog.ru",
-            "gov.ru",
-            "mil.ru",
-            "edu.ru",
-            "mos.ru",
-            "spb.ru",
-            "mo.ru",
-            "reg.ru",
-            "my.games",
-            "mirtesen.ru",
-            "vseinstrumenti.ru",
-            "citilink.ru",
-            "mvideo.ru",
-            "dns-shop.ru",
-            "sima-land.ru",
-            "s7.ru",
-            "aeroflot.ru",
-            "pobeda.aero",
-            "utair.ru",
-            "uralairlines.ru",
-            "smartavia.com",
-            "rossiya-airlines.com"
-          ],
-          "outboundTag": "direct"
-        },
-        {
-          "type": "field",
-          "ip": [
-            "0.0.0.0/8",
-            "10.0.0.0/8",
-            "100.64.0.0/10",
-            "127.0.0.0/8",
-            "169.254.0.0/16",
-            "172.16.0.0/12",
-            "192.0.0.0/24",
-            "192.0.2.0/24",
-            "192.168.0.0/16",
-            "198.18.0.0/15",
-            "198.51.100.0/24",
-            "203.0.113.0/24",
-            "224.0.0.0/4",
-            "240.0.0.0/4",
-            "255.255.255.255/32",
-            "::/128",
-            "::1/128",
-            "64:ff9b::/96",
-            "64:ff9b:1::/48",
-            "100::/64",
-            "2001::/32",
-            "2001:20::/28",
-            "2001:db8::/32",
-            "2002::/16",
-            "fc00::/7",
-            "fe80::/10",
-            "ff00::/8"
-          ],
-          "outboundTag": "direct"
-        },
-        {
-          "type": "field",
-          "network": "tcp,udp",
-          "outboundTag": "proxy-0"
-        }
-      ],
-      "domainMatcher": "hybrid",
-      "domainStrategy": "IPIfNonMatch"
-    },
-    "inbounds": [
-      {
-        "tag": "socks",
-        "port": 10808,
-        "listen": "127.0.0.1",
-        "protocol": "socks",
-        "settings": {
-          "udp": true,
-          "auth": "noauth"
-        },
-        "sniffing": {
-          "enabled": true,
-          "routeOnly": false,
-          "destOverride": [
-            "http",
-            "tls"
-          ]
-        }
-      },
-      {
-        "tag": "http",
-        "port": 10809,
-        "listen": "127.0.0.1",
-        "protocol": "http",
-        "settings": {
-          "allowTransparent": false
-        },
-        "sniffing": {
-          "enabled": true,
-          "routeOnly": false,
-          "destOverride": [
-            "http",
-            "tls"
-          ]
-        }
-      }
-    ],
-    "outbounds": [
-      {
-        "protocol": "trojan",
-        "settings": {
-          "servers": [
-            {
-              "address": "185.229.9.95",
-              "port": 443,
-              "password": "2aM7VpLzg1_e4LuHA2atxutqpvnWL7rR"
             }
           ]
         },
@@ -2915,12 +1425,8 @@
           "network": "tcp",
           "security": "tls",
           "tlsSettings": {
-            "serverName": "node251.overgroup.cloud",
-            "fingerprint": "firefox",
-            "alpn": [
-              "h2",
-              "http/1.1"
-            ]
+            "serverName": "usr-6b09ce88-api-v3.alcors.net",
+            "fingerprint": "firefox"
           }
         },
         "tag": "proxy-0"
@@ -2945,7 +1451,7 @@
         "proxy-0"
       ]
     },
-    "remarks": "🇺🇸 США | 🔗 Каскад",
+    "remarks": "🇪🇪 Эстония | 🔗 Каскад",
     "meta": {
       "description": "Оптимизирован"
     }
@@ -3145,11 +1651,736 @@
         "settings": {
           "vnext": [
             {
-              "address": "188.72.112.1",
+              "address": "38.17.65.129",
+              "port": 3036,
+              "users": [
+                {
+                  "id": "d1ec39e3-ad7b-4b65-9f65-813696f9a04e",
+                  "encryption": "mlkem768x25519plus.native.0rtt.x8try52PFaTDSgZvj01fbRsH43gXD5Dx0S3yX1QkuB8"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "none"
+        },
+        "tag": "proxy-0"
+      },
+      {
+        "tag": "direct",
+        "protocol": "freedom"
+      },
+      {
+        "tag": "block",
+        "protocol": "blackhole"
+      }
+    ],
+    "burstObservatory": {
+      "pingConfig": {
+        "timeout": "3s",
+        "interval": "5m",
+        "sampling": 1,
+        "destination": "http://www.gstatic.com/generate_204"
+      },
+      "subjectSelector": [
+        "proxy-0"
+      ]
+    },
+    "remarks": "🇫🇮 Финляндия | 🔗 Каскад",
+    "meta": {
+      "description": "Оптимизирован"
+    }
+  },
+  {
+    "dns": {
+      "servers": [
+        "1.1.1.1",
+        "8.8.8.8",
+        "77.88.8.8"
+      ],
+      "queryStrategy": "UseIP"
+    },
+    "routing": {
+      "rules": [
+        {
+          "type": "field",
+          "protocol": [
+            "quic"
+          ],
+          "outboundTag": "block"
+        },
+        {
+          "type": "field",
+          "protocol": [
+            "bittorrent"
+          ],
+          "outboundTag": "block"
+        },
+        {
+          "type": "field",
+          "domain": [
+            "regexp:(^|\\.)ru$",
+            "regexp:(^|\\.)su$",
+            "regexp:(^|\\.)xn--p1ai$",
+            "yandex.ru",
+            "ya.ru",
+            "yandex.net",
+            "yandex.org",
+            "yandex.com",
+            "kinopoisk.ru",
+            "vk.com",
+            "vk.ru",
+            "vk.me",
+            "vkvideo.ru",
+            "mail.ru",
+            "ok.ru",
+            "sberbank.ru",
+            "sber.ru",
+            "tinkoff.ru",
+            "tcsbank.ru",
+            "avito.ru",
+            "youla.ru",
+            "auto.ru",
+            "drom.ru",
+            "drive2.ru",
+            "wildberries.ru",
+            "wb.ru",
+            "ozon.ru",
+            "ozon.travel",
+            "lamoda.ru",
+            "cdek.ru",
+            "boxberry.ru",
+            "pochta.ru",
+            "russianpost.ru",
+            "rutube.ru",
+            "dzen.ru",
+            "smotrim.ru",
+            "matchtv.ru",
+            "rbc.ru",
+            "ria.ru",
+            "tass.ru",
+            "interfax.ru",
+            "vedomosti.ru",
+            "kommersant.ru",
+            "lenta.ru",
+            "rambler.ru",
+            "gazeta.ru",
+            "mk.ru",
+            "kp.ru",
+            "aif.ru",
+            "iz.ru",
+            "cnews.ru",
+            "habr.com",
+            "pikabu.ru",
+            "vc.ru",
+            "dtf.ru",
+            "gosuslugi.ru",
+            "uslugi.ru",
+            "nalog.ru",
+            "gov.ru",
+            "mil.ru",
+            "edu.ru",
+            "mos.ru",
+            "spb.ru",
+            "mo.ru",
+            "reg.ru",
+            "my.games",
+            "mirtesen.ru",
+            "vseinstrumenti.ru",
+            "citilink.ru",
+            "mvideo.ru",
+            "dns-shop.ru",
+            "sima-land.ru",
+            "s7.ru",
+            "aeroflot.ru",
+            "pobeda.aero",
+            "utair.ru",
+            "uralairlines.ru",
+            "smartavia.com",
+            "rossiya-airlines.com"
+          ],
+          "outboundTag": "direct"
+        },
+        {
+          "type": "field",
+          "ip": [
+            "0.0.0.0/8",
+            "10.0.0.0/8",
+            "100.64.0.0/10",
+            "127.0.0.0/8",
+            "169.254.0.0/16",
+            "172.16.0.0/12",
+            "192.0.0.0/24",
+            "192.0.2.0/24",
+            "192.168.0.0/16",
+            "198.18.0.0/15",
+            "198.51.100.0/24",
+            "203.0.113.0/24",
+            "224.0.0.0/4",
+            "240.0.0.0/4",
+            "255.255.255.255/32",
+            "::/128",
+            "::1/128",
+            "64:ff9b::/96",
+            "64:ff9b:1::/48",
+            "100::/64",
+            "2001::/32",
+            "2001:20::/28",
+            "2001:db8::/32",
+            "2002::/16",
+            "fc00::/7",
+            "fe80::/10",
+            "ff00::/8"
+          ],
+          "outboundTag": "direct"
+        },
+        {
+          "type": "field",
+          "network": "tcp,udp",
+          "outboundTag": "proxy-0"
+        }
+      ],
+      "domainMatcher": "hybrid",
+      "domainStrategy": "IPIfNonMatch"
+    },
+    "inbounds": [
+      {
+        "tag": "socks",
+        "port": 10808,
+        "listen": "127.0.0.1",
+        "protocol": "socks",
+        "settings": {
+          "udp": true,
+          "auth": "noauth"
+        },
+        "sniffing": {
+          "enabled": true,
+          "routeOnly": false,
+          "destOverride": [
+            "http",
+            "tls"
+          ]
+        }
+      },
+      {
+        "tag": "http",
+        "port": 10809,
+        "listen": "127.0.0.1",
+        "protocol": "http",
+        "settings": {
+          "allowTransparent": false
+        },
+        "sniffing": {
+          "enabled": true,
+          "routeOnly": false,
+          "destOverride": [
+            "http",
+            "tls"
+          ]
+        }
+      }
+    ],
+    "outbounds": [
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "152.232.82.197",
               "port": 443,
               "users": [
                 {
-                  "id": "faf6b8af-e741-4ef5-b1e2-25a3f413cc8e",
+                  "id": "25a567dd-a86b-4411-af3b-829e2b26956a",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "api.videobereg.cc",
+            "fingerprint": "firefox",
+            "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
+            "shortId": "a8"
+          }
+        },
+        "tag": "proxy-0"
+      },
+      {
+        "tag": "direct",
+        "protocol": "freedom"
+      },
+      {
+        "tag": "block",
+        "protocol": "blackhole"
+      }
+    ],
+    "burstObservatory": {
+      "pingConfig": {
+        "timeout": "3s",
+        "interval": "5m",
+        "sampling": 1,
+        "destination": "http://www.gstatic.com/generate_204"
+      },
+      "subjectSelector": [
+        "proxy-0"
+      ]
+    },
+    "remarks": "🇺🇸 США",
+    "meta": {
+      "description": "Оптимизирован"
+    }
+  },
+  {
+    "dns": {
+      "servers": [
+        "1.1.1.1",
+        "8.8.8.8",
+        "77.88.8.8"
+      ],
+      "queryStrategy": "UseIP"
+    },
+    "routing": {
+      "rules": [
+        {
+          "type": "field",
+          "protocol": [
+            "quic"
+          ],
+          "outboundTag": "block"
+        },
+        {
+          "type": "field",
+          "protocol": [
+            "bittorrent"
+          ],
+          "outboundTag": "block"
+        },
+        {
+          "type": "field",
+          "domain": [
+            "regexp:(^|\\.)ru$",
+            "regexp:(^|\\.)su$",
+            "regexp:(^|\\.)xn--p1ai$",
+            "yandex.ru",
+            "ya.ru",
+            "yandex.net",
+            "yandex.org",
+            "yandex.com",
+            "kinopoisk.ru",
+            "vk.com",
+            "vk.ru",
+            "vk.me",
+            "vkvideo.ru",
+            "mail.ru",
+            "ok.ru",
+            "sberbank.ru",
+            "sber.ru",
+            "tinkoff.ru",
+            "tcsbank.ru",
+            "avito.ru",
+            "youla.ru",
+            "auto.ru",
+            "drom.ru",
+            "drive2.ru",
+            "wildberries.ru",
+            "wb.ru",
+            "ozon.ru",
+            "ozon.travel",
+            "lamoda.ru",
+            "cdek.ru",
+            "boxberry.ru",
+            "pochta.ru",
+            "russianpost.ru",
+            "rutube.ru",
+            "dzen.ru",
+            "smotrim.ru",
+            "matchtv.ru",
+            "rbc.ru",
+            "ria.ru",
+            "tass.ru",
+            "interfax.ru",
+            "vedomosti.ru",
+            "kommersant.ru",
+            "lenta.ru",
+            "rambler.ru",
+            "gazeta.ru",
+            "mk.ru",
+            "kp.ru",
+            "aif.ru",
+            "iz.ru",
+            "cnews.ru",
+            "habr.com",
+            "pikabu.ru",
+            "vc.ru",
+            "dtf.ru",
+            "gosuslugi.ru",
+            "uslugi.ru",
+            "nalog.ru",
+            "gov.ru",
+            "mil.ru",
+            "edu.ru",
+            "mos.ru",
+            "spb.ru",
+            "mo.ru",
+            "reg.ru",
+            "my.games",
+            "mirtesen.ru",
+            "vseinstrumenti.ru",
+            "citilink.ru",
+            "mvideo.ru",
+            "dns-shop.ru",
+            "sima-land.ru",
+            "s7.ru",
+            "aeroflot.ru",
+            "pobeda.aero",
+            "utair.ru",
+            "uralairlines.ru",
+            "smartavia.com",
+            "rossiya-airlines.com"
+          ],
+          "outboundTag": "direct"
+        },
+        {
+          "type": "field",
+          "ip": [
+            "0.0.0.0/8",
+            "10.0.0.0/8",
+            "100.64.0.0/10",
+            "127.0.0.0/8",
+            "169.254.0.0/16",
+            "172.16.0.0/12",
+            "192.0.0.0/24",
+            "192.0.2.0/24",
+            "192.168.0.0/16",
+            "198.18.0.0/15",
+            "198.51.100.0/24",
+            "203.0.113.0/24",
+            "224.0.0.0/4",
+            "240.0.0.0/4",
+            "255.255.255.255/32",
+            "::/128",
+            "::1/128",
+            "64:ff9b::/96",
+            "64:ff9b:1::/48",
+            "100::/64",
+            "2001::/32",
+            "2001:20::/28",
+            "2001:db8::/32",
+            "2002::/16",
+            "fc00::/7",
+            "fe80::/10",
+            "ff00::/8"
+          ],
+          "outboundTag": "direct"
+        },
+        {
+          "type": "field",
+          "network": "tcp,udp",
+          "outboundTag": "proxy-0"
+        }
+      ],
+      "domainMatcher": "hybrid",
+      "domainStrategy": "IPIfNonMatch"
+    },
+    "inbounds": [
+      {
+        "tag": "socks",
+        "port": 10808,
+        "listen": "127.0.0.1",
+        "protocol": "socks",
+        "settings": {
+          "udp": true,
+          "auth": "noauth"
+        },
+        "sniffing": {
+          "enabled": true,
+          "routeOnly": false,
+          "destOverride": [
+            "http",
+            "tls"
+          ]
+        }
+      },
+      {
+        "tag": "http",
+        "port": 10809,
+        "listen": "127.0.0.1",
+        "protocol": "http",
+        "settings": {
+          "allowTransparent": false
+        },
+        "sniffing": {
+          "enabled": true,
+          "routeOnly": false,
+          "destOverride": [
+            "http",
+            "tls"
+          ]
+        }
+      }
+    ],
+    "outbounds": [
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "136.234.36.150",
+              "port": 443,
+              "users": [
+                {
+                  "id": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "49f2e4t.nl2.h1clayd.click",
+            "fingerprint": "firefox",
+            "publicKey": "zzv2w3-MzC8jUCuZq8WrH9JQa6xVyZDofawm_zW250I",
+            "shortId": "817b6027890c4b91"
+          }
+        },
+        "tag": "proxy-0"
+      },
+      {
+        "tag": "direct",
+        "protocol": "freedom"
+      },
+      {
+        "tag": "block",
+        "protocol": "blackhole"
+      }
+    ],
+    "burstObservatory": {
+      "pingConfig": {
+        "timeout": "3s",
+        "interval": "5m",
+        "sampling": 1,
+        "destination": "http://www.gstatic.com/generate_204"
+      },
+      "subjectSelector": [
+        "proxy-0"
+      ]
+    },
+    "remarks": "🇫🇷 Франция | 🔗 Каскад",
+    "meta": {
+      "description": "Оптимизирован"
+    }
+  },
+  {
+    "dns": {
+      "servers": [
+        "1.1.1.1",
+        "8.8.8.8",
+        "77.88.8.8"
+      ],
+      "queryStrategy": "UseIP"
+    },
+    "routing": {
+      "rules": [
+        {
+          "type": "field",
+          "protocol": [
+            "quic"
+          ],
+          "outboundTag": "block"
+        },
+        {
+          "type": "field",
+          "protocol": [
+            "bittorrent"
+          ],
+          "outboundTag": "block"
+        },
+        {
+          "type": "field",
+          "domain": [
+            "regexp:(^|\\.)ru$",
+            "regexp:(^|\\.)su$",
+            "regexp:(^|\\.)xn--p1ai$",
+            "yandex.ru",
+            "ya.ru",
+            "yandex.net",
+            "yandex.org",
+            "yandex.com",
+            "kinopoisk.ru",
+            "vk.com",
+            "vk.ru",
+            "vk.me",
+            "vkvideo.ru",
+            "mail.ru",
+            "ok.ru",
+            "sberbank.ru",
+            "sber.ru",
+            "tinkoff.ru",
+            "tcsbank.ru",
+            "avito.ru",
+            "youla.ru",
+            "auto.ru",
+            "drom.ru",
+            "drive2.ru",
+            "wildberries.ru",
+            "wb.ru",
+            "ozon.ru",
+            "ozon.travel",
+            "lamoda.ru",
+            "cdek.ru",
+            "boxberry.ru",
+            "pochta.ru",
+            "russianpost.ru",
+            "rutube.ru",
+            "dzen.ru",
+            "smotrim.ru",
+            "matchtv.ru",
+            "rbc.ru",
+            "ria.ru",
+            "tass.ru",
+            "interfax.ru",
+            "vedomosti.ru",
+            "kommersant.ru",
+            "lenta.ru",
+            "rambler.ru",
+            "gazeta.ru",
+            "mk.ru",
+            "kp.ru",
+            "aif.ru",
+            "iz.ru",
+            "cnews.ru",
+            "habr.com",
+            "pikabu.ru",
+            "vc.ru",
+            "dtf.ru",
+            "gosuslugi.ru",
+            "uslugi.ru",
+            "nalog.ru",
+            "gov.ru",
+            "mil.ru",
+            "edu.ru",
+            "mos.ru",
+            "spb.ru",
+            "mo.ru",
+            "reg.ru",
+            "my.games",
+            "mirtesen.ru",
+            "vseinstrumenti.ru",
+            "citilink.ru",
+            "mvideo.ru",
+            "dns-shop.ru",
+            "sima-land.ru",
+            "s7.ru",
+            "aeroflot.ru",
+            "pobeda.aero",
+            "utair.ru",
+            "uralairlines.ru",
+            "smartavia.com",
+            "rossiya-airlines.com"
+          ],
+          "outboundTag": "direct"
+        },
+        {
+          "type": "field",
+          "ip": [
+            "0.0.0.0/8",
+            "10.0.0.0/8",
+            "100.64.0.0/10",
+            "127.0.0.0/8",
+            "169.254.0.0/16",
+            "172.16.0.0/12",
+            "192.0.0.0/24",
+            "192.0.2.0/24",
+            "192.168.0.0/16",
+            "198.18.0.0/15",
+            "198.51.100.0/24",
+            "203.0.113.0/24",
+            "224.0.0.0/4",
+            "240.0.0.0/4",
+            "255.255.255.255/32",
+            "::/128",
+            "::1/128",
+            "64:ff9b::/96",
+            "64:ff9b:1::/48",
+            "100::/64",
+            "2001::/32",
+            "2001:20::/28",
+            "2001:db8::/32",
+            "2002::/16",
+            "fc00::/7",
+            "fe80::/10",
+            "ff00::/8"
+          ],
+          "outboundTag": "direct"
+        },
+        {
+          "type": "field",
+          "network": "tcp,udp",
+          "outboundTag": "proxy-0"
+        }
+      ],
+      "domainMatcher": "hybrid",
+      "domainStrategy": "IPIfNonMatch"
+    },
+    "inbounds": [
+      {
+        "tag": "socks",
+        "port": 10808,
+        "listen": "127.0.0.1",
+        "protocol": "socks",
+        "settings": {
+          "udp": true,
+          "auth": "noauth"
+        },
+        "sniffing": {
+          "enabled": true,
+          "routeOnly": false,
+          "destOverride": [
+            "http",
+            "tls"
+          ]
+        }
+      },
+      {
+        "tag": "http",
+        "port": 10809,
+        "listen": "127.0.0.1",
+        "protocol": "http",
+        "settings": {
+          "allowTransparent": false
+        },
+        "sniffing": {
+          "enabled": true,
+          "routeOnly": false,
+          "destOverride": [
+            "http",
+            "tls"
+          ]
+        }
+      }
+    ],
+    "outbounds": [
+      {
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "136.234.9.17",
+              "port": 443,
+              "users": [
+                {
+                  "id": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
                   "encryption": "none"
                 }
               ]
@@ -3158,283 +2389,16 @@
         },
         "streamSettings": {
           "network": "xhttp",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "cdnok.b2ai.top",
-            "fingerprint": "firefox",
-            "alpn": [
-              "h2"
-            ]
-          },
-          "xhttpSettings": {
-            "mode": "packet-up",
-            "host": "cdnok.b2ai.top",
-            "path": "/api/v1/telemetry/call/",
-            "extra": {
-              "mode": "packet-up",
-              "path": "/api/v1/telemetry/call/",
-              "scMaxEachPostBytes": 32768.0,
-              "scMinPostsIntervalMs": 35.0,
-              "seqKey": "chunk_id",
-              "seqPlacement": "query",
-              "serverMaxHeaderBytes": 65536.0,
-              "sessionIDKey": "X-Upload-Token",
-              "sessionIDPlacement": "header",
-              "uplinkChunkSize": 4096.0,
-              "uplinkDataKey": "X-Data",
-              "uplinkDataPlacement": "header",
-              "uplinkHTTPMethod": "GET",
-              "xPaddingBytes": "16-64",
-              "xPaddingHeader": "X-Client-Version",
-              "xPaddingKey": "hash",
-              "xPaddingMethod": "tokenish",
-              "xPaddingObfsMode": true,
-              "xPaddingPlacement": "queryInHeader"
-            }
-          }
-        },
-        "tag": "proxy-0"
-      },
-      {
-        "tag": "direct",
-        "protocol": "freedom"
-      },
-      {
-        "tag": "block",
-        "protocol": "blackhole"
-      }
-    ],
-    "burstObservatory": {
-      "pingConfig": {
-        "timeout": "3s",
-        "interval": "5m",
-        "sampling": 1,
-        "destination": "http://www.gstatic.com/generate_204"
-      },
-      "subjectSelector": [
-        "proxy-0"
-      ]
-    },
-    "remarks": "🇸🇪 Швеция | 🔗 Каскад",
-    "meta": {
-      "description": "Оптимизирован"
-    }
-  },
-  {
-    "dns": {
-      "servers": [
-        "1.1.1.1",
-        "8.8.8.8",
-        "77.88.8.8"
-      ],
-      "queryStrategy": "UseIP"
-    },
-    "routing": {
-      "rules": [
-        {
-          "type": "field",
-          "protocol": [
-            "quic"
-          ],
-          "outboundTag": "block"
-        },
-        {
-          "type": "field",
-          "protocol": [
-            "bittorrent"
-          ],
-          "outboundTag": "block"
-        },
-        {
-          "type": "field",
-          "domain": [
-            "regexp:(^|\\.)ru$",
-            "regexp:(^|\\.)su$",
-            "regexp:(^|\\.)xn--p1ai$",
-            "yandex.ru",
-            "ya.ru",
-            "yandex.net",
-            "yandex.org",
-            "yandex.com",
-            "kinopoisk.ru",
-            "vk.com",
-            "vk.ru",
-            "vk.me",
-            "vkvideo.ru",
-            "mail.ru",
-            "ok.ru",
-            "sberbank.ru",
-            "sber.ru",
-            "tinkoff.ru",
-            "tcsbank.ru",
-            "avito.ru",
-            "youla.ru",
-            "auto.ru",
-            "drom.ru",
-            "drive2.ru",
-            "wildberries.ru",
-            "wb.ru",
-            "ozon.ru",
-            "ozon.travel",
-            "lamoda.ru",
-            "cdek.ru",
-            "boxberry.ru",
-            "pochta.ru",
-            "russianpost.ru",
-            "rutube.ru",
-            "dzen.ru",
-            "smotrim.ru",
-            "matchtv.ru",
-            "rbc.ru",
-            "ria.ru",
-            "tass.ru",
-            "interfax.ru",
-            "vedomosti.ru",
-            "kommersant.ru",
-            "lenta.ru",
-            "rambler.ru",
-            "gazeta.ru",
-            "mk.ru",
-            "kp.ru",
-            "aif.ru",
-            "iz.ru",
-            "cnews.ru",
-            "habr.com",
-            "pikabu.ru",
-            "vc.ru",
-            "dtf.ru",
-            "gosuslugi.ru",
-            "uslugi.ru",
-            "nalog.ru",
-            "gov.ru",
-            "mil.ru",
-            "edu.ru",
-            "mos.ru",
-            "spb.ru",
-            "mo.ru",
-            "reg.ru",
-            "my.games",
-            "mirtesen.ru",
-            "vseinstrumenti.ru",
-            "citilink.ru",
-            "mvideo.ru",
-            "dns-shop.ru",
-            "sima-land.ru",
-            "s7.ru",
-            "aeroflot.ru",
-            "pobeda.aero",
-            "utair.ru",
-            "uralairlines.ru",
-            "smartavia.com",
-            "rossiya-airlines.com"
-          ],
-          "outboundTag": "direct"
-        },
-        {
-          "type": "field",
-          "ip": [
-            "0.0.0.0/8",
-            "10.0.0.0/8",
-            "100.64.0.0/10",
-            "127.0.0.0/8",
-            "169.254.0.0/16",
-            "172.16.0.0/12",
-            "192.0.0.0/24",
-            "192.0.2.0/24",
-            "192.168.0.0/16",
-            "198.18.0.0/15",
-            "198.51.100.0/24",
-            "203.0.113.0/24",
-            "224.0.0.0/4",
-            "240.0.0.0/4",
-            "255.255.255.255/32",
-            "::/128",
-            "::1/128",
-            "64:ff9b::/96",
-            "64:ff9b:1::/48",
-            "100::/64",
-            "2001::/32",
-            "2001:20::/28",
-            "2001:db8::/32",
-            "2002::/16",
-            "fc00::/7",
-            "fe80::/10",
-            "ff00::/8"
-          ],
-          "outboundTag": "direct"
-        },
-        {
-          "type": "field",
-          "network": "tcp,udp",
-          "outboundTag": "proxy-0"
-        }
-      ],
-      "domainMatcher": "hybrid",
-      "domainStrategy": "IPIfNonMatch"
-    },
-    "inbounds": [
-      {
-        "tag": "socks",
-        "port": 10808,
-        "listen": "127.0.0.1",
-        "protocol": "socks",
-        "settings": {
-          "udp": true,
-          "auth": "noauth"
-        },
-        "sniffing": {
-          "enabled": true,
-          "routeOnly": false,
-          "destOverride": [
-            "http",
-            "tls"
-          ]
-        }
-      },
-      {
-        "tag": "http",
-        "port": 10809,
-        "listen": "127.0.0.1",
-        "protocol": "http",
-        "settings": {
-          "allowTransparent": false
-        },
-        "sniffing": {
-          "enabled": true,
-          "routeOnly": false,
-          "destOverride": [
-            "http",
-            "tls"
-          ]
-        }
-      }
-    ],
-    "outbounds": [
-      {
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "185.86.147.85",
-              "port": 10457,
-              "users": [
-                {
-                  "id": "127d5b50-9705-416c-9cef-9149710a45e8",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
           "security": "reality",
           "realitySettings": {
-            "serverName": "ads.x5.ru",
+            "serverName": "ed3eadx.nl12.h1clayd.click",
             "fingerprint": "firefox",
-            "publicKey": "MAQju7q8wIeEznBQoDXP9l4SpuAkEs8CGDKaNNpKlHI",
-            "shortId": "4326"
+            "publicKey": "xI0aQcic3D_8SdtUY5dD29neDHlcbFR4LFXUYrrmbHQ",
+            "shortId": "3dcf69d763d39741"
+          },
+          "xhttpSettings": {
+            "mode": "auto",
+            "path": "/9c37b4ecd99a"
           }
         },
         "tag": "proxy-0"
@@ -3659,11 +2623,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "37.18.14.156",
-              "port": 1505,
+              "address": "5.129.200.123",
+              "port": 8881,
               "users": [
                 {
-                  "id": "cdb0d0b3-9a61-4bdc-b2be-0119e4471f54",
+                  "id": "e460e7b2-a146-4468-87ed-52510b2caae6",
                   "encryption": "none"
                 }
               ]
@@ -3674,13 +2638,13 @@
           "network": "grpc",
           "security": "reality",
           "realitySettings": {
-            "serverName": "iv.kommersant.ru",
-            "fingerprint": "firefox",
-            "publicKey": "5nRL3eh_pQWHdej0It-V9mOapVLSi4PgkgjG9iqhpSw",
-            "shortId": "a5bd715862513387"
+            "serverName": "dl.google.com",
+            "fingerprint": "qq",
+            "publicKey": "Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0",
+            "shortId": "aabbccdd"
           },
           "grpcSettings": {
-            "serviceName": "grpc",
+            "serviceName": "grpc-tunnel",
             "multiMode": false
           }
         },
@@ -3706,7 +2670,7 @@
         "proxy-0"
       ]
     },
-    "remarks": "🇬🇧 Великобритания | 🔗 Каскад",
+    "remarks": "🇸🇪 Швеция | 🔗 Каскад",
     "meta": {
       "description": "Оптимизирован"
     }
@@ -3934,11 +2898,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "135.126.21.141",
-              "port": 47443,
+              "address": "189.74.116.11",
+              "port": 443,
               "users": [
                 {
-                  "id": "976f82d9-0e6b-40ed-9c09-cafd06c4bc98",
+                  "id": "25a567dd-a86b-4411-af3b-829e2b26956a",
                   "encryption": "none",
                   "flow": "xtls-rprx-vision"
                 }
@@ -3950,10 +2914,10 @@
           "network": "tcp",
           "security": "reality",
           "realitySettings": {
-            "serverName": "tg.mech-pro.online",
+            "serverName": "api.mediatropa.cc",
             "fingerprint": "firefox",
-            "publicKey": "2-l612CTVIhib8m5qtGe1cFB1r9ob8K9ZONMKxy6vn8",
-            "shortId": "73c41be2"
+            "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
+            "shortId": "a8"
           }
         },
         "tag": "proxy-0"
@@ -3963,13 +2927,12 @@
         "settings": {
           "vnext": [
             {
-              "address": "83.243.86.215",
-              "port": 8443,
+              "address": "62.238.79.145",
+              "port": 8084,
               "users": [
                 {
-                  "id": "c53ea5e9-ed8b-4990-805d-7f1d6451426c",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
+                  "id": "c2fef02f-323b-41dc-94a4-445a01faa77b",
+                  "encryption": "none"
                 }
               ]
             }
@@ -3979,39 +2942,30 @@
           "network": "tcp",
           "security": "reality",
           "realitySettings": {
-            "serverName": "durov.sky-vault.top",
+            "serverName": "www.tgju.org",
             "fingerprint": "firefox",
-            "publicKey": "fSVfR9NB-6J6smrZlavi0GWd8JfDh0aXuEkKbtuFzUI",
-            "shortId": "3cbc3d737fb9c4af"
+            "publicKey": "hcTBXqeKZNE0cnfZRpRgaksOtytez98BEoT07JPloSU",
+            "shortId": "e3ed291a7f5cadb5"
           }
         },
         "tag": "proxy-1"
       },
       {
-        "protocol": "vless",
+        "protocol": "hysteria",
         "settings": {
-          "vnext": [
-            {
-              "address": "45.15.161.5",
-              "port": 443,
-              "users": [
-                {
-                  "id": "018cc321-b683-400c-84df-9f94fc14e44f",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
+          "version": 2,
+          "address": "189.74.114.49",
+          "port": 54183
         },
         "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "c3f5cb9e.fi23.h1clayd.shop",
-            "fingerprint": "firefox",
-            "publicKey": "IPe3TKJ84tWTMFnJH2ZtO93O_F548wzGKcs2Q00aCn4",
-            "shortId": "aaf5efcafe9a1b1e"
+          "network": "hysteria",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "outh.yandex-cloud.org"
+          },
+          "hysteriaSettings": {
+            "version": 2,
+            "auth": "25a567dd-a86b-4411-af3b-829e2b26956a"
           }
         },
         "tag": "proxy-2"
@@ -4021,29 +2975,28 @@
         "settings": {
           "vnext": [
             {
-              "address": "45.15.169.84",
-              "port": 777,
+              "address": "185.226.94.207",
+              "port": 8443,
               "users": [
                 {
-                  "id": "c086ebf9-79b8-4da8-aaf0-3d243dc945ee",
-                  "encryption": "none"
+                  "id": "29187105-4fb1-4586-b3d0-a136859afcc9",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
                 }
               ]
             }
           ]
         },
         "streamSettings": {
-          "network": "grpc",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "it.nvidia.com",
+          "network": "tcp",
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "gold3.ertebatgoostar.ir",
             "fingerprint": "firefox",
-            "publicKey": "kuU6kCQnPZSnNxA2oAy3tBwE3puma1NOSAsrH-DiJmo",
-            "shortId": "06c60aeaf70291"
-          },
-          "grpcSettings": {
-            "serviceName": "",
-            "multiMode": false
+            "alpn": [
+              "h2",
+              "http/1.1"
+            ]
           }
         },
         "tag": "proxy-3"
@@ -4053,11 +3006,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "72.56.69.70",
+              "address": "94.183.216.250",
               "port": 443,
               "users": [
                 {
-                  "id": "00799b08-1090-4ed3-bec0-0fa26816a703",
+                  "id": "1876a04b-cf9b-4cc5-9cf8-715d57faabf0",
                   "encryption": "none"
                 }
               ]
@@ -4065,16 +3018,16 @@
           ]
         },
         "streamSettings": {
-          "network": "xhttp",
+          "network": "ws",
           "security": "tls",
           "tlsSettings": {
-            "serverName": "plaksa.bootless.ru"
+            "serverName": "dl1-de1.penguin-easyconnet.ir",
+            "fingerprint": "firefox"
           },
-          "xhttpSettings": {
-            "mode": "auto",
-            "path": "/api/v2/stream",
-            "extra": {
-              "noSSEHeader": false
+          "wsSettings": {
+            "path": "/games/fortnite",
+            "headers": {
+              "Host": "dl1-de1.penguin-easyconnet.ir"
             }
           }
         },
@@ -4085,11 +3038,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "89.37.192.226",
-              "port": 443,
+              "address": "196.198.111.182",
+              "port": 8443,
               "users": [
                 {
-                  "id": "5a9af404-4b34-4f21-a6b3-5cf506579722",
+                  "id": "f121ffc8-f6dc-4728-a871-a05e3f9cf8c5",
                   "encryption": "none",
                   "flow": "xtls-rprx-vision"
                 }
@@ -4099,34 +3052,33 @@
         },
         "streamSettings": {
           "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "rum-prsv-forum-reverse.keno.su",
-            "fingerprint": "firefox",
-            "publicKey": "YW3XTkK7iRW2W7UQJygEu0IiSnxTOHjcVe6qG_-l-SM",
-            "shortId": "a1b2c3d4e5f60718"
+          "security": "tls",
+          "tlsSettings": {
+            "serverName": "usr-6b09ce88-api-v3.alcors.net",
+            "fingerprint": "firefox"
           }
         },
         "tag": "proxy-5"
       },
       {
-        "protocol": "hysteria",
+        "protocol": "vless",
         "settings": {
-          "version": 2,
-          "address": "85.117.240.253",
-          "port": 25043
+          "vnext": [
+            {
+              "address": "38.17.65.129",
+              "port": 3036,
+              "users": [
+                {
+                  "id": "d1ec39e3-ad7b-4b65-9f65-813696f9a04e",
+                  "encryption": "mlkem768x25519plus.native.0rtt.x8try52PFaTDSgZvj01fbRsH43gXD5Dx0S3yX1QkuB8"
+                }
+              ]
+            }
+          ]
         },
         "streamSettings": {
-          "network": "hysteria",
-          "security": "tls",
-          "tlsSettings": {
-            "serverName": "b1636ft.us17.h1clayd.shop",
-            "pinnedPeerCertSha256": "df817af6d3b9bd450c6245173355c87352446f7a670d955568e262f6969724a9"
-          },
-          "hysteriaSettings": {
-            "version": 2,
-            "auth": "6345ee32-7b62-4584-902d-07cfe588a02e"
-          }
+          "network": "tcp",
+          "security": "none"
         },
         "tag": "proxy-6"
       },
@@ -4135,11 +3087,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "83.141.73.90",
+              "address": "152.232.82.197",
               "port": 443,
               "users": [
                 {
-                  "id": "e894c08a-fecc-46f5-bf03-c95d0274c79d",
+                  "id": "25a567dd-a86b-4411-af3b-829e2b26956a",
                   "encryption": "none",
                   "flow": "xtls-rprx-vision"
                 }
@@ -4151,10 +3103,10 @@
           "network": "tcp",
           "security": "reality",
           "realitySettings": {
-            "serverName": "e293c7t.us6.h1clayd.click",
+            "serverName": "api.videobereg.cc",
             "fingerprint": "firefox",
-            "publicKey": "cEapNjAtrnPz_dCSziCJVvXJf2Mq_FtY5UabpQFmI0w",
-            "shortId": "449f801b009f33f4"
+            "publicKey": "r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs",
+            "shortId": "a8"
           }
         },
         "tag": "proxy-7"
