@@ -1,0 +1,5 @@
+#profile-title: Vezatrum БС
+#profile-update-interval: 4
+#subscription-userinfo: upload=0; download=0; total=536870912000; expire=1796964048
+#x-expire-days-total: 7
+#x-expire-ts: 1796964048
