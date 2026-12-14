@@ -2,3 +2,5 @@
 #profile-update-interval: 24
 #subscription-userinfo: upload=0; download=0; total=536870912000; expire=0
 #announce: ✨ Бесплатный VPN, подпишись
+
+vless://e09df3d3-de8e-4a2a-a70c-2af7fdf8b79e@warsaw.telemetryapi.uk:443?encryption=none&security=tls&sni=warsaw.telemetryapi.uk&alpn=h2&fp=chrome&type=xhttp&mode=packet-up&host=warsaw.telemetryapi.uk&path=%2Fxhttp%2F#%F0%9F%87%B5%F0%9F%87%B1%20%20%D0%9F%D0%BE%D0%BB%D1%8C%D1%88%D0%B0
