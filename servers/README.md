@@ -1,21 +1,10 @@
-# ZloyHapp parser exports
+# Server export groups
 
-The local parser in ZloyHapp writes one file per subscription:
+The parser writes two plain-text subscriptions:
 
-`servers/<subscription-name>_<id>.txt`
+- `BS.txt`: the default group. URIs without a ЧС/CHS/blacklist label go here.
+- `CHS.txt`: only URIs whose display remark contains a standalone `ЧС`, `CHS`, `black`, or `blacklist` marker.
 
-- `<subscription-name>` is a filesystem-safe version of the subscription name.
-- `<id>` is a stable numeric ID allocated locally by the app (1, 2, 3, ...).
-- Each file contains one supported URI per line.
-- A JSON with multiple server outbounds is exported as a group of URI lines.
-- On later hourly refreshes, the same file is updated, so the link stays stable.
+A JSON document with multiple server outbounds is converted into multiple URI lines. Those lines stay together as a subscription group, not collapsed to a single URI.
 
-The app receives the resulting GitHub file URL after a successful upload.
-
-## Authentication
-
-ZloyHapp must ask the user for a fine-grained GitHub token at first use. Grant only **Contents: Read and write** on the `OceaniaVPN/StekloVPN` repository. Do not hard-code a token into the APK.
-
-## Important privacy warning
-
-The repository is currently public. VLESS/VMess/Trojan/SS and similar URIs contain credentials. Every uploaded file is therefore public to anyone with the link (and potentially discoverable by browsing the repository). Use a private repository or only publish servers intended for public sharing.
+The Worker keeps an aggregate per user/subscription in D1. To publish full URI values to this public repository, the Worker variable `PUBLISH_SERVER_URIS=true` must be explicitly set. VPN URIs include credentials; do not enable publication unless making them public is intentional.
