@@ -1,3 +1,3 @@
-# Auto-generated server group: BS
-# Populated by the StekloVPN parser when PUBLISH_SERVER_URIS=true.
-# Full VPN URIs contain access credentials. Keep this repository private or intentionally publicize them.
+# Auto-generated locally by ZloyHapp.
+# Group: BS (regular servers)
+# One supported server URI per line. Generated after a subscription refresh.
