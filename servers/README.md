@@ -1,10 +1,11 @@
-# Server export groups
+# Server URI exports
 
-The parser writes two plain-text subscriptions:
+`BS.txt` and `CHS.txt` are output targets for the **local parser inside ZloyHapp**.
 
-- `BS.txt`: the default group. URIs without a ЧС/CHS/blacklist label go here.
-- `CHS.txt`: only URIs whose display remark contains a standalone `ЧС`, `CHS`, `black`, or `blacklist` marker.
+- The app downloads and parses each subscription on the device.
+- JSON/Xray/Sing-box/Clash entries are converted into shareable server URIs.
+- A JSON with multiple server outbounds produces multiple lines (a server group).
+- The parser separates entries into `BS.txt` and `CHS.txt` and removes duplicates.
+- The Worker does not parse subscriptions or publish these files.
 
-A JSON document with multiple server outbounds is converted into multiple URI lines. Those lines stay together as a subscription group, not collapsed to a single URI.
-
-The Worker keeps an aggregate per user/subscription in D1. To publish full URI values to this public repository, the Worker variable `PUBLISH_SERVER_URIS=true` must be explicitly set. VPN URIs include credentials; do not enable publication unless making them public is intentional.
+**Security:** server URIs normally contain access credentials. Keep this repository private before enabling automatic uploads, or use sanitized test data only.
