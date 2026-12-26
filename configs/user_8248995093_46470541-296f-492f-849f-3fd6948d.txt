@@ -1,0 +1,7 @@
+#profile-title: Yanikogoneybival
+#profile-update-interval: 67
+#subscription-userinfo: upload=0; download=0; total=536870912000; expire=1926840790
+#profile-web-page-url: @pian52
+#announce: Кочголда
+#x-expire-days-total: 1488
+#x-expire-ts: 1926840790
