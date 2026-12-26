@@ -1,0 +1,7 @@
+#profile-title: VikushaEblysha
+#profile-update-interval: 3
+#subscription-userinfo: upload=0; download=0; total=536870912000; expire=1926841141
+#profile-web-page-url: @Pian52
+#announce: Создатель этой хуйни @Pian52
+#x-expire-days-total: 1488
+#x-expire-ts: 1926841141
