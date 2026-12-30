@@ -1,0 +1,7 @@
+#profile-title: KASP\566
+#profile-update-interval: 1
+#subscription-userinfo: upload=0; download=0; total=536870912000; expire=1801247554
+#profile-web-page-url: t.me/MyVPNSupport
+#announce: Бесплатный VPN
+#x-expire-days-total: 30
+#x-expire-ts: 1801247554
