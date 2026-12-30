@@ -1,0 +1,839 @@
+<!doctype html>
+<!--[if lt IE 7]> <html class="no-js lt-ie9 lt-ie8 lt-ie7" lang="en"> <![endif]-->
+<!--[if IE 7]>    <html class="no-js lt-ie9 lt-ie8" lang="en"> <![endif]-->
+<!--[if IE 8]>    <html class="no-js lt-ie9" lang="en"> <![endif]-->
+<!--[if gt IE 8]><!--> <html class="no-js" lang="en"> <!--<![endif]-->
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="Description"
+        content="AngularJS is what HTML would have been, had it been designed for building web-apps.
+                 Declarative templates with data-binding, MVW, MVVM, MVC, dependency injection and great
+                 testability story all implemented with pure client-side JavaScript!">
+  <title>AngularJS — Superheroic JavaScript MVW Framework</title>
+  <link rel="icon" href="favicon.ico" type="image/x-icon">
+  <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+  <link href="https://fonts.googleapis.com/css?family=Roboto:400,300,500,400italic,700" rel="stylesheet" type="text/css"/>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/docs.css">
+  <link rel="stylesheet" href="css/font-awesome.css">
+  <link href="google-code-prettify/prettify.css" type="text/css" rel="stylesheet">
+  <link rel="stylesheet" href="css/angular.css">
+
+  <base href="/">
+
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+  <script id="angularScript"
+    src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular.min.js"></script>
+  <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular-animate.min.js"></script>
+</head>
+
+  ﻿<!--[if lte IE 8]>
+    <script>
+      document.createElement('tabs');
+      document.createElement('pane');
+      document.createElement('ng-pluralize');
+    </script>
+  <![endif]-->
+</head>
+<body ng-controller="AppController" class="homepage">
+  <!-- Prompt IE 6 users to install Chrome Frame. Remove this if you support IE 6.
+       chromium.org/developers/how-tos/chrome-frame-getting-started -->
+  <!--[if lt IE 7]><p class=chromeframe>Your browser is <em>ancient!</em> <a href="https://browsehappy.com/">Upgrade to a different browser</a> to experience this site.</p><![endif]-->
+  <header class="header">
+    <nav id="navbar-main" class="navbar navbar-fixed-top">
+      <div class="navbar-inner">
+        <div class="container">
+          <h1 class="brand"><a href="https://angularjs.org"><img width="117" height="30" src="img/angularjs-for-header-only.svg" alt="AngularJS"></a></h1>
+
+          <ul class="nav">
+            <li class="dropdown" uib-dropdown>
+              <a href="#" class="dropdown-toggle" uib-dropdown-toggle>Learn</a>
+              <ul class="dropdown-menu" uib-dropdown-menu>
+                <li><a href="https://docs.angularjs.org/tutorial">Tutorial</a></li>
+                <li><a href="https://docs.angularjs.org/misc/faq">FAQ</a></li>
+                <li><a href="https://www.youtube.com/user/angularjs">Videos</a></li>
+                <li><a href="https://www.madewithangular.com/categories/angularjs/">Case Studies</a></li>
+              </ul>
+            </li>
+            <li class="dropdown" uib-dropdown>
+              <a href="#" class="dropdown-toggle" uib-dropdown-toggle>Develop</a>
+              <ul class="dropdown-menu" uib-dropdown-menu>
+                <li><a href="https://docs.angularjs.org/guide">Developer Guide</a></li>
+                <li><a href="https://docs.angularjs.org/api">API Reference</a></li>
+                <li><a href="https://docs.angularjs.org/error">Error Reference</a></li>
+                <li><a href="https://docs.angularjs.org/misc/contribute">Contribute</a></li>
+                <li><a href="https://github.com/angular/angular-seed">Seed App project template</a></li>
+                <li><a href="https://github.com/angular/angular.js">GitHub</a></li>
+                <li><a href="https://code.angularjs.org/">Download</a></li>
+              </ul>
+            </li>
+            <li class="dropdown" uib-dropdown>
+              <a href="#" class="dropdown-toggle" uib-dropdown-toggle>Discuss</a>
+              <ul class="dropdown-menu" uib-dropdown-menu>
+                <li><a href="https://blog.angular.io">Blog</a></li>
+                <li><a href="https://twitter.com/angular">Twitter</a></li>
+                <li><a href="https://github.com/angular/angular.js/issues">Feature & Bug Tracker</a></li>
+                <li><a href="https://groups.google.com/g/angular">Mailing List</a></li>
+                <li><a href="https://webchat.freenode.net/?channels=angularjs&uio=d4">IRC</a></li>
+                <li><a href="https://gitter.im/angular/angular.js">Gitter</a></li>
+              </ul>
+            </li>
+          </ul>
+
+        </div>
+      </div>
+    </nav>
+    <nav id="navbar-notice" class="navbar navbar-fixed-top">
+      <div class="navbar-inner">
+        <div class="container">
+          <p class="site-notice">
+            AngularJS support has officially ended as of January 2022.
+              <a href="https://docs.angularjs.org/misc/version-support-status">
+                See what ending support means
+              </a> and
+              <a href="https://goo.gle/angularjs-end-of-life">
+                read the end of life announcement</a>.<br>
+              Visit <a href="https://angular.io">angular.io</a> for the actively supported
+              Angular.
+          </p>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <div role="main">
+    <div class="stage-container">
+      <div class="hero">
+
+        <h2>AngularJS</h2>
+
+        <div class="text-center">
+          <a href="https://angular.io" target="_blank" class="button button-large button-primary has-shield has-shadow">
+            Try the New Angular
+            <sup class="badge-new">New</sup>
+          </a>
+        </div>
+
+        <div class="text-center">
+          <a class="button button-large button-secondary has-shield download-btn" href="" ng-click="showDownloadModal()">
+            Download AngularJS
+          </a>
+        </div>
+
+        <div class="text-center">
+          <div class="alert">
+            AngularJS support has officially ended as of January 2022.
+              <a href="https://docs.angularjs.org/misc/version-support-status">
+                See what ending support means
+              </a> and
+              <a href="https://goo.gle/angularjs-end-of-life">
+                read the end of life announcement</a>.<br>
+              Visit <a href="https://angular.io">angular.io</a> for the actively supported
+              Angular.
+          </div>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="announcement-bar">
+      <ul>
+        <li>
+          <a class="button button-small button-plain" href="https://github.com/angular/angular.js">
+            <i class="icon-github-sign icon-large"></i> View on GitHub
+          </a>
+        </li>
+
+        <li>
+          <a href="https://twitter.com/angular" class="twitter-follow-button" data-show-count="true">Follow @angular</a>
+        </li>
+      </ul>
+    </div>
+
+
+    <div class="container about-container">
+      <div class="row first">
+        <div class="span4">
+          <h3 class="text-display-1">Why AngularJS?</h3>
+          <p class="text-body">
+            HTML is great for declaring static documents, but it falters when we try to use it for
+            declaring dynamic views in web-applications. AngularJS lets you extend HTML vocabulary
+            for your application. The resulting environment is extraordinarily expressive, readable,
+            and quick to develop.
+          </p>
+        </div>
+
+        <div class="span4">
+          <h3 class="text-display-1">Alternatives</h3>
+          <p class="text-body">
+            Other frameworks deal with HTML’s shortcomings by either abstracting away HTML, CSS,
+            and/or JavaScript or by providing an imperative way for manipulating the DOM. Neither of
+            these address the root problem that HTML was not designed for dynamic views.
+          </p>
+        </div>
+
+        <div class="span4">
+          <h3 class="text-display-1">Extensibility</h3>
+          <p class="text-body">
+            AngularJS is a toolset for building the framework most suited to your application
+            development. It is fully extensible and works well with other libraries. Every feature
+            can be modified or replaced to suit your unique development workflow and feature needs.
+            Read on to find out how.
+          </p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div role="main" class="container">
+    <h3 class="text-display-1" id="the-basics">The Basics</h3>
+    <div class="row example">
+      <div class="span8 app-source" app-source="hello.html" annotate="hello.annotation"></div>
+      <div class="span4">
+        <span hint></span>
+        <span class="pull-right" plnkr="hello.html"></span>
+        <div class="tabs-spacer"></div>
+        <div app-run="hello.html" class="well"></div>
+        <h3>Watch as we build this app</h3>
+        <div class="video-img" ng-click="showVideo('https://www.youtube.com/embed/uFTFsKmkQnQ?&autoplay=1')">
+          <img class="video" src="img/video.png">
+        </div>
+      </div>
+    </div>
+
+
+
+    <h3 class="text-display-1" id="add-some-control">Add Some Control</h3>
+    <div class="row">
+      <div class="span4">
+        <h4 class="text-title">Data Binding</h4>
+        <p class="text-body">
+          Data-binding is an automatic way of updating the view whenever the model changes, as
+          well as updating the model whenever the view changes. This is awesome because it
+          eliminates DOM manipulation from the list of things you have to worry about.
+        </p>
+      </div>
+      <div class="span4">
+        <h4 class="text-title">Controller</h4>
+        <p class="text-body">
+          Controllers are the behavior behind the DOM elements. AngularJS lets you express the
+          behavior in a clean readable form without the usual boilerplate of updating the DOM,
+          registering callbacks or watching model changes.
+        </p>
+      </div>
+      <div class="span4">
+        <h4 class="text-title">Plain JavaScript</h4>
+        <p class="text-body">
+          Unlike other frameworks, there is no need to inherit from proprietary types in order to wrap the
+          model in accessors methods. AngularJS models are plain old JavaScript objects. This makes your code easy to
+          test, maintain, reuse, and again free from boilerplate.
+        </p>
+      </div>
+    </div>
+    <div class=" row example">
+      <div class="span8 app-source" app-source="todo.html todo.js todo.css" annotate="todo.annotation" module="todoApp"></div>
+      <div class="span4">
+        <span hint></span>
+        <span class="pull-right" plnkr="todo.html todo.js todo.css" module="todoApp"></span>
+        <div class="tabs-spacer"></div>
+        <div app-run="todo.html" module="todoApp" class="well"></div>
+        <h4 class="text-title">Watch as we build this app</h4>
+        <div class="video-img" ng-click="showVideo('https://www.youtube.com/embed/WuiHuZq_cg4?&autoplay=1')">
+          <img class="video" src="img/video.png">
+        </div>
+      </div>
+    </div>
+
+    <div class="modal hide fade" style="display: none;" id="videoModal">
+      <div class="modal-header">
+        <a class="close" data-dismiss="modal">×</a>
+        <h4 class="text-title">AngularJS Todo Tutorial</h4>
+      </div>
+      <div class="modal-body">
+      </div>
+    </div>
+
+    <h3 class="text-display-1" id="create-components">Create Components</h3>
+    <div class="row">
+      <div class="span4">
+        <h3 class="text-title">Directives</h4>
+        <p class="text-body">
+          Directives are a unique and powerful feature available in AngularJS. Directives let
+          you invent new HTML syntax, specific to your application.
+        </p>
+      </div>
+      <div class="span4">
+        <h3 class="text-title">Reusable Components</h4>
+        <p class="text-body">
+          We use directives to create reusable components. A component allows you to hide complex
+          DOM structure, CSS, and behavior. This lets you focus either on what the application
+          does or how the application looks separately.
+        </p>
+      </div>
+      <div class="span4">
+        <h3 class="text-title">Localization</h4>
+        <p class="text-body">
+          An important part of serious apps is localization. AngularJS's locale aware filters and
+          stemming directives give you building blocks to make your application available in all
+          locales.
+        </p>
+      </div>
+    </div>
+    <div class=" row example">
+      <div class="span8 app-source" app-source="tabs.html components.js app.js" annotate="tabs.annotation" module="app"></div>
+      <div class="span4">
+        <span hint></span>
+        <span class="pull-right" plnkr="tabs.html components.js app.js" module="app"></span>
+        <div class="tabs-spacer"></div>
+        <h4>Locale: US</h4>
+        <div app-run="tabs.html" module="app-us" class="well"></div>
+        <div class="tabs-spacer"></div>
+        <h4>Locale: SK</h4>
+        <div app-run="tabs.html" module="app-sk" class="well"></div>
+      </div>
+    </div>
+
+    <h3 class="text-display-1" id="wire-up-a-backend">Navigation, Forms and Backends</h3>
+    <div class="row">
+      <div class="span4">
+        <h4 class="text-title">Deep Linking</h4>
+        <p class="text-body">
+          A deep link reflects where the user is in the app. This is useful so users can bookmark
+          and email links to locations within the app. Round trip apps get this automatically, but
+          AJAX apps by their nature do not. AngularJS combines the benefits of deep linking with
+          desktop app-like behavior.
+        </p>
+      </div>
+      <div class="span4">
+        <h4 class="text-title">Form Validation</h4>
+        <p class="text-body">
+          Client-side form validation is an important part of a great user experience.
+          AngularJS lets you declare the validation rules of the form without having to write
+          JavaScript code. Write less code, go have beer sooner.
+        </p>
+      </div>
+      <div class="span4">
+        <h4 class="text-title">Server Communication</h4>
+        <p class="text-body">
+          AngularJS provides built-in services on top of XHR as well as various other backends
+          using third party libraries. Promises further simplify your code
+          by handling asynchronous return of data.
+        </p>
+      </div>
+    </div>
+
+    <h3 class="text-display-1" id="testability">Testability Built-in</h3>
+    <div class="row">
+      <div class="span6">
+        <h4 class="text-title">Injectable</h4>
+        <p class="text-body">
+          The dependency injection in AngularJS allows you to declaratively describe how your
+          application is wired. This means that your application needs no <code>main()</code>
+          method which is usually an unmaintainable mess. Dependency injection is also a core to
+          AngularJS. This means that any component which does not fit your needs can easily be
+          replaced.
+        </p>
+      </div>
+      <div class="span6">
+        <h4 class="text-title">Testable</h4>
+        <p class="text-body">
+          AngularJS was designed from ground up to be testable. It encourages behavior-view
+          separation, comes pre-bundled with mocks, and takes full advantage of dependency
+          injection. It also comes with end-to-end scenario runner which eliminates test flakiness
+          by understanding the inner workings of AngularJS.
+        </p>
+      </div>
+    </div>
+    <div class="spacer"></div>
+  </div>
+
+  <footer class="footer">
+    <div class="container">
+      <p class="pull-right"><a href="#" target="_self">Back to top</a></p>
+      <p>Super-powered by Google ©2010-2021</p>
+      <p>Code licensed under the
+        <a href="https://github.com/angular/angular.js/blob/master/LICENSE" target="_blank">The
+          MIT License</a>. Documentation licensed under <a
+            href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.
+      </p>
+    </div>
+  </footer>
+
+  <!-- JavaScript at the bottom for fast page loading -->
+  <!-- end scripts -->
+
+  <div class="hello-code">
+    <!-- ============== Hello ============== -->
+
+    <script type="text/ng-template" id="hello.html">
+      <div>
+        <label>Name:</label>
+        <input type="text" ng-model="yourName" placeholder="Enter a name here">
+        <hr>
+        <h1>Hello {{yourName}}!</h1>
+      </div>
+    </script>
+    <script type="text/ng-template" id="hello.annotation">
+      { "hello.html":
+          { "ng-app": "Tells AngularJS to be active in this portion of the page. In this case the entire document."
+          , "angular.min.js": "Load AngularJS."
+          , "ng-model": "This links the form and the model. This means that any changes to the control update the data in your model, and when you change the model it updates the control. Try it! Type in the control and see it update below."
+          , "{{yourName}}": "The <code>{{ }}</code> are a declarative way of specifying data binding locations in the HTML. AngularJS will automatically update this text whenever the <code>yourName</code> property changes."
+          }
+      }
+    </script>
+  </div>
+  <div class="todo-code">
+    <!-- ============== TODO ============== -->
+    <style type="text/css" id="todo.css">
+      .done-true {
+        text-decoration: line-through;
+        color: grey;
+      }
+    </style>
+    <script id="todo.js">
+      angular.module('todoApp', [])
+        .controller('TodoListController', function() {
+          var todoList = this;
+          todoList.todos = [
+            {text:'learn AngularJS', done:true},
+            {text:'build an AngularJS app', done:false}];
+
+          todoList.addTodo = function() {
+            todoList.todos.push({text:todoList.todoText, done:false});
+            todoList.todoText = '';
+          };
+
+          todoList.remaining = function() {
+            var count = 0;
+            angular.forEach(todoList.todos, function(todo) {
+              count += todo.done ? 0 : 1;
+            });
+            return count;
+          };
+
+          todoList.archive = function() {
+            var oldTodos = todoList.todos;
+            todoList.todos = [];
+            angular.forEach(oldTodos, function(todo) {
+              if (!todo.done) todoList.todos.push(todo);
+            });
+          };
+        });
+    </script>
+    <script type="text/ng-template" id="todo.html">
+      <h2>Todo</h2>
+      <div ng-controller="TodoListController as todoList">
+        <span>{{todoList.remaining()}} of {{todoList.todos.length}} remaining</span>
+        [ <a href="" ng-click="todoList.archive()">archive</a> ]
+        <ul class="unstyled">
+          <li ng-repeat="todo in todoList.todos">
+            <label class="checkbox">
+              <input type="checkbox" ng-model="todo.done">
+              <span class="done-{{todo.done}}">{{todo.text}}</span>
+            </label>
+          </li>
+        </ul>
+        <form ng-submit="todoList.addTodo()">
+          <input type="text" ng-model="todoList.todoText"  size="30"
+                 placeholder="add new todo here">
+          <input class="btn-primary" type="submit" value="add">
+        </form>
+      </div>
+    </script>
+    <script type="text/ng-template" id="todo.annotation">
+      { "todo.html":
+        { "ng-app": "Tells AngularJS to be active in this portion of the page. In this case the entire document."
+        , "angular.min.js": "Load AngularJS."
+        , "todo.js": "Your behavior lives in JavaScript controllers."
+        , "ng-controller": "The behavior of content under this element will be managed using the <code>TodoListController</code> class defined in <code>todo.js</code>."
+        , "{{remaining()}}": "The <code>{{ }}</code> are a declarative way of specifying data binding locations in the HTML. AngularJS will automatically update this text whenever the <code>remaining()</code> function return value changes."
+        , "ng-click": "Instead of registering event-handlers, you declare which method on the controller to call. Here clicking the link will call <code>archive()</code> method."
+        , "ng-repeat": "Use <code>ng-repeat</code> to unroll a collection. Here, for every object in <code>todos</code>, AngularJS will create new copy of the <code>&lt;li&gt;</code> element. When objects are added to the <code>todos</code> collection the <code>ng-repeat</code> automatically adds new <code>&lt;li&gt;</code> elements into the DOM. Similarly when the objects are removed from <code>todos</code> then the corresponding <code>&lt;li&gt;</code> element is removed as well. This is one of the most versatile directives in AngularJS."
+        , "ng-model": "This links the form and the model. This means that any changes to the control update the data in your model, and when you change the model it updates the control. AngularJS automatically copies the state of the checkbox into <code>todo.done</code>. Conversely, if you update <code>todo.done</code> you will see the checkbox respond accordingly."
+        , "{{todo.done}}": "To show strikethroughs for completed tasks we have created a CSS class <code>done-true</code>. When the <code>todo.done</code> is <code>true</code> the resulting CSS selector is <code>done-true</code> which then applies the strikethrough."
+        , "ng-submit": "Intercepts form submission and instead calls <code>addTodo()</code>. Inside this method we read the <code>todoText</code> property and insert it into the <code>todos</code> collection."
+        }
+
+      , "todo.css":
+        { ".done-true": "Add strikethrough decoration when the task is done."
+        }
+
+      , "todo.js":
+        { "TodoListController": "The controller is the code behind the view. You can clearly see your application behavior because there is no DOM manipulation or framework specific boilerplate. Just simple, readable JavaScript."
+        , "$scope": "<code>$scope</code> contains your model data. It is the glue between the controller and the view. The <code>$scope</code> is just one of the services that can be injected into the controller."
+        , "todos": "We are creating the model with two initial todo items. Notice that you simply assign your model to the <code>$scope</code> and AngularJS reflects the state in the UI automatically. The model data is a Plain-Old-JavaScript-Object no need to wrap it in proxy or accesses the property through special setter methods."
+        , "addTodo": "We are assigning the behavior into the <code>$scope</code> so that the <code>ng-submit</code> can invoke it."
+        , "push": "This is just the <code>Array.push</code> method. Calling it updates the model, which then updates the view through data-binding. The <code>ng&ndash;repeat</code> is bound to this array. It automatically unrolls the array and adds the new DOM element into the view. (see <code>ng&ndash;repeat</code> in the <code>index.html</code> tab.)"
+        , "todoText = ''": "Because of  bi-directional data-binding, the model is always up to date. This means that we can simply read the state of the user input. No need for registering callbacks, event listeners or using framework dependent API."
+        , "''": "Writing to the form controls is just as easy. The data-binding will clear the control for us."
+        , "remaining": "This is a computed property. No need to define its dependencies or worry about when it needs to be updated."
+        , "todos = []": "You can replace the model with new instance at any time, without doing any special model listener registration."
+        }
+      }
+    </script>
+  </div>
+  <div class="tabs-code">
+    <!-- ============== Tabs ============== -->
+    <script id="components.js">
+      angular.module('components', [])
+
+        .directive('tabs', function() {
+          return {
+            restrict: 'E',
+            transclude: true,
+            scope: {},
+            controller: function($scope, $element) {
+              var panes = $scope.panes = [];
+
+              $scope.select = function(pane) {
+                angular.forEach(panes, function(pane) {
+                  pane.selected = false;
+                });
+                pane.selected = true;
+              }
+
+              this.addPane = function(pane) {
+                if (panes.length == 0) $scope.select(pane);
+                panes.push(pane);
+              }
+            },
+            template:
+              '<div class="tabbable">' +
+                '<ul class="nav nav-tabs">' +
+                  '<li ng-repeat="pane in panes" ng-class="{active:pane.selected}">'+
+                    '<a href="" ng-click="select(pane)">{{pane.title}}</a>' +
+                  '</li>' +
+                '</ul>' +
+                '<div class="tab-content" ng-transclude></div>' +
+              '</div>',
+            replace: true
+          };
+        })
+
+        .directive('pane', function() {
+          return {
+            require: '^tabs',
+            restrict: 'E',
+            transclude: true,
+            scope: { title: '@' },
+            link: function(scope, element, attrs, tabsController) {
+              tabsController.addPane(scope);
+            },
+            template:
+              '<div class="tab-pane" ng-class="{active: selected}" ng-transclude>' +
+              '</div>',
+            replace: true
+          };
+        })
+    </script>
+    <script>
+      angular.module('app-us', ['app', 'ngLocal.us']);
+      angular.module('app-sk', ['app', 'ngLocal.sk']);
+    </script>
+    <script id="app.js">
+      angular.module('app', ['components'])
+
+      .controller('BeerCounter', function($scope, $locale) {
+        $scope.beers = [0, 1, 2, 3, 4, 5, 6];
+        if ($locale.id == 'en-us') {
+          $scope.beerForms = {
+            0: 'no beers',
+            one: '{} beer',
+            other: '{} beers'
+          };
+        } else {
+          $scope.beerForms = {
+            0: 'žiadne pivo',
+            one: '{} pivo',
+            few: '{} pivá',
+            other: '{} pív'
+          };
+        }
+      });
+    </script>
+    <script type="text/ng-template" id="tabs.html">
+      <tabs>
+        <pane title="Localization">
+          <span>Date: {{ '2012-04-01' | date:'fullDate' }}</span><br>
+          <span>Currency: {{ 123456 | currency }}</span><br>
+          <span>Number: {{ 98765.4321 | number }}</span><br>
+        </pane>
+        <pane title="Pluralization">
+          <div ng-controller="BeerCounter">
+            <div ng-repeat="beerCount in beers">
+              <ng-pluralize count="beerCount" when="beerForms"></ng-pluralize>
+            </div>
+          </div>
+        </pane>
+      </tabs>
+    </script>
+    <script type="text/ng-template" id="tabs.annotation">
+      { "tabs.html":
+        { "\"app\"": "The <code>ng-app</code> activates the <code>app</code> module for this page region. The module contains the BeerCounter controller and has a dependency on the <code>components</code> module, which contains the HTML extension (directives) for <code>&lt;tabs&gt;</code> and <code>&lt;pane&gt;</code> components."
+        , "tabs": "We've extended HTML's vocabulary with a custom <code>tabs</code> element. The <code>tabs</code> abstracts the complex HTML structure and behavior necessary for rendering of tabs. The result is a more readable view and very easily reusable syntax."
+        , "pane": "Again, we've extended the HTML vocabulary with a custom <code>pane</code> element. The <code>pane</code> element renders the panes of each tab. The result is a more readable view."
+        , "title": "Components can take input parameters in the form of HTML attributes. In this case the <code>title</code> attribute specifies the tab's text."
+        , "Localization": "An example demonstrating localization features of AngularJS: date, number and currency formatting."
+        , "Pluralization": "An example demonstrating pluralization features of AngularJS. Notice that that the plural form of 'beer' changes in 'SK' locale at zero, one, two, and five beers."
+        , "BeerCounter": "We use the <code>BeerCounter</code> controller to set up counting rules depending on the locale."
+        , "ng-pluralize": "The <code>ng-pluralize</code> directive selects the right plural format for each locale. Unlike English, other languages often have complex plural rules depending on the number of items involved."
+        , "count": "Binds to the number property. The count becomes the selector for the plural form to choose."
+        , "when": "Binds to pluralization rules. The rules are unique for each locale and language combination."
+        }
+      , "components.js":
+        { "directive": "Use the module's <code>directive()</code> method to define new HTML vocabulary for our components. "
+        , "tabs": "Define the <code>&lt;tabs&gt;</code> component."
+        , "controller": "Just like with the application, the component can have a controller that provides the component's behavior."
+        , "$element": "Current DOM element of the component."
+        , "$scope": "Current scope of the component."
+        , "select": "Publish a <code>select()</code> method which will be used by the view to switch between tabs."
+        , "addPane": "Components often need to collaborate together as a unit. In our case the <code>&lt;pane&gt;</code> will use the <code>addPane()</code> method to be register itself with its <code>&lt;tabs&gt;</code> container."
+        , "template": "The <code>template</code> is the HTML which needs to be rendered by the browser instead of the <code>&lt;tabs&gt;</code> placeholder. Notice that the HTML in this template can have other directives within it."
+        , "restrict": "The <code>restrict</code> specifies the HTML format of the component. In this case the <code>&lt;tabs&gt;</code> must be an HTML element."
+        , "ng-transclude": "Marks the location where the contents of the <code>&lt;tabs&gt;</code> element will be placed."
+        , "transclude": "Specifies that when AngularJS replaces the <code>&lt;tabs&gt;</code> element with the expanded HTML that it should place the original content somewhere specified by an <code>ng-transclude</code> directive (see below)."
+        , "scope": "Our component needs to have a private scope so that its view properties are not accidentally modified outside the <code>&lt;tabs&gt;</code>. If you do need to expose attributes, you can declare input/output attributes. See the <code>&lt;pane&gt;</code> component below for an example."
+        , "replace": "Tells AngularJS that the original <code>&lt;tabs&gt;</code> element should be replaced with the <code>template</code> rather than appending to it."
+        , "active": "We set the <code>active</code> CSS class to show the currently active tab."
+        , "require": "Specify that the <code>&lt;pane&gt;</code> component must be inside a <code>&lt;tabs&gt;</code> component. This gives the <code>&lt;pane&gt;</code> component access to the <code>&lt;tabs&gt;</code>' controller methods -- the <code>addPane()</code> method in this case."
+        , "tabsController": "As we've specified we <code>require</code> the <code>&lt;tabs&gt;</code> as our container, we get passed its controller instance."
+        , "ng-click": "Select the clicked tab."
+        , "bind": "Specifies how is the <code>title</code> attribute on the <code>&lt;pane&gt;</code> element interpreted. The <code>bind</code> strategy copies the interpolated value to <code>&lt;pane&gt;</code>'s scope. This makes <code>title</code> available for binding in <code>template</code>."
+        }
+      , "app.js":
+        { "$locale": "The <code>$locale</code> service contains meta-data for the current locale. There are AngularJS locale modules available for each language locale combination."
+        , "beers": "Set up beers counting array. We will iterate over this array and see how the 'beers' count gets rendered for each count."
+        , "id": "Create different pluralization rules based on locale. In an actual app, one would load a different module which would contain translation as well as localization rules for each language."
+        , "beerForms": "Pluralization rules for English."
+        , "components": "The <code>app</code> module declares a dependency on the <code>components</code> module, which ensures that the directives in the <code>components</code> module are also loaded into the application."
+        }
+      }
+    </script>
+  </div>
+
+  <script src="google-code-prettify/prettify.min.js"></script>
+  <script src="js/homepage.js"></script>
+  <script src="js/download-data.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/angular-ui-bootstrap/1.1.2/ui-bootstrap-tpls.min.js"></script>
+  <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular-resource.min.js"></script>
+  <script src="https://ajax.googleapis.com/ajax/libs/angularjs/1.8.2/angular-route.min.js"></script>
+  <script src="https://cdn.firebase.com/js/client/2.0.4/firebase.js"></script>
+  <script src="https://cdn.firebase.com/libs/angularfire/0.9.0/angularfire.min.js"></script>
+  <script src="https://code.angularjs.org/1.8.2/i18n/angular-locale_sk.js"></script>
+  <script>
+    angular.module('ngLocal.sk', [])._configBlocks.push(angular.module('ngLocale')._configBlocks[0]);
+  </script>
+  <script src="https://code.angularjs.org/1.8.2/i18n/angular-locale_en-us.js"></script>
+  <script>
+    angular.module('ngLocal.us', [])._configBlocks.push(angular.module('ngLocale')._configBlocks[0]);
+    angular.bootstrap(document, ['ngRoute', 'homepage', 'ngLocal.us']);
+  </script>
+
+  <script async src="https://platform.twitter.com/widgets.js"></script>
+  <script type="text/javascript">
+    var _gaq=[
+      ['_setAccount','UA-8594346-3'],
+      ['_setDomainName', '.angularjs.org'],
+      ['_trackPageview'],['_trackPageLoadTime']
+    ];
+
+    (function() {
+      var ga = document.createElement('script'); ga.type = 'text/javascript'; ga.async = true;
+      ga.src = ('https:' == document.location.protocol ? 'https://ssl' : 'http://www') + '.google-analytics.com/ga.js';
+      var s = document.getElementsByTagName('script')[0]; s.parentNode.insertBefore(ga, s);
+    })();
+  </script>
+</body>
+</html>
+����JFIFHH���ICC_PROFILE�0mntrRGB XYZ �acsp���-	desc�$rXYZgXYZ(bXYZ<wtptPrTRCd(gTRCd(bTRCd(cprt�<mlucenUSsRGBXYZ o�8��XYZ b����XYZ $����XYZ ���-paraff�Y�
+[mlucenUS Google Inc. 2016��C		
+	
+
+	��C		��@@"��	
+��O!1AQ"aq	2�#BRb��3r��$C����Sc%4����s�7DU�����	��?!1AQa"q�2�����#BR��br��3��$&4����?�������m�9�kՁ�鬌�gY�:XA5�Ƴ�u���c�Ħȕ)-2ҜR��;{'��I&�&���N���C^c��G�=����A�TD�Ԅ˪�V[g�O�+��i0��<�qՕ���Fᖰ���pn9S׷ץeC.��r8�i>Z=�tY�m��E�n�TiZ`�[t�u�ζ��J���x9�T�I�D��큡-��p;i�LV�.+�$n)*��(�IZF8>�{��e/��~K6u�P�$F`��T��yM�;������+z���m��Rj�j��0)�����R/d�2��-֦Z�TɫLQ��R���O�I9l�U]qe0�O6���H � �MY�[BS>$��2�Q-{F��b�5�ta�6���'��P��ÆNiqwt�-!DQ��P o4�b��������I���I���µ�wdUЈ�	�~�T'��_FzI� ���kԥ�B��W׾Q�^1<,T7>�aQ��%+b�o���]<�KnCI>�d���)�JC��T�S�BrT����H*R�8�'���k��5d�-���W��CPbN�0�f⣭�snNe �y���:ʙ*}�S������!9>�LUh�����AB���GvXxW�+�v�4�m�J]���UBr���j$4�O�ӎ����J�r�/�u�I�G��U*oJj�*0Z���?�$�^`�e�73%��)R�����7�	�L�)p�З4�&#P6���E�3��A��@Ώ�Y'�_&�q��\�YV������`�ƹ�NN�_vF>�}����p<�����IΘ�ФMlM�4B[!D�y>�7v2ê
+?.u��H�$�26ꝫ�"�Ԕ�`4���h�QFJ�=���4``�{�[�jihtQYI�����r��ƹ�O'MDS��h>q�����iKq)�$�`�ܑ��K�'		'H�F�})a@�mn�z�oO��W�I���'�!'����}4ŕ��`4�v��G~n�ǯOM�UǷs����u��q�ȯV���<���l��b�[s����k���N�l�P+ճm	H$��\;Zs�*ii�rx���F��ݫ��X�%^c�������D��*�5�)�r,�4�aN�%�s��Y�+
+�0�^�d���67#��A�~��Ķ���=�S-���T_9% -�Ւ��s���ŵ �H�%"��ڞI�������m.�l����&�U���,22���'$��M�q���S�-EJR�J��I��!�Za�KlX��tJ���I�@'\�Lt�;8[Ͳ�s�a�����GVTO?=|�>Z�J����8�4&�
+�A#宁��i`�4!1�I�N�n�ʴ)�(�5����I+¸��Mj#��醲�cRmڮF�ؼ��\�r�8�жД:F:����������l�>{�}L�k���u:��^o�c�jԼo�[��Z�C�"�uO�|��C�p�	q{Rx=��U�H�+N8羝[��2�!�n6�R��A����6�^!���Oc�>��Ax�r׈х'QWO�^��r�������u�NqUR�����W�<خ��A]X=X�=:o7�3��h�V`�wqk+5H�ZK���	I#^�>�	���N��׈}+���n��!�����G!Dv=�F었��8�Ǹ�A��q��Q�I�%�a	���Y'��X�]���W�n��iR��AƉ
+��
+�B@�@��V��Q�6�A��RcC�)/����3�2�u�Z���<����tU�8ҳ�H�$�P�S����+>�~l4f.�ȸ�*���
+�Zhp|Hm�$~��'���PHzo�͸pb3"��콼#�˫�R\؄g�)a���9�#x��Z��ّT �?�t���Į�����a��$���1H%&F��V��*�Ĥ�Jd�O�C�ծ��b����S�P�7
+��	sd/��Gj�����m�����NTuq~4�K�/^����**is�̑M�bS�IH�P�j�q���l��n�z\4������&K��n+aN���G�C�$_�v�yu�&�R|4@�2�@�[-����B@�d����5OuǺ��s�G�rd�=-��52m�~)��t�E�u��u��m�N"��c?
+t�$�'�I���[v΋]���O�Ty)�oV$O��l�u��/>���Ji�h�6���	����jU��Z����K>�����d�[�-�z�l�]�
+b��ud�o��K�b�k�;yV�2�����b4�a*u/0�
+~��=E)$�^.,E���:҈	ZZ�G)��H�'�Ʒ3���[���y����k���.���)TLD��T����[ϙIP��]�cTR�s�|$�����U��Z�l@�SYd��
+w��$����U����pD�m�4���ȶ㠃��J�~���Pav�� ���ߊ/��c�TO.՚�I1ԓ�'$ўC���s�_�m����:��*k���iv0�/�H�K���;)��3�-��
+M��-���mG�1����)���d>r����S��?z#����#�g���U9	C#��w�@܌B��57�C®�����ѝM�TCrK=l9�S����-�\�ˋ�*�i � �D��W�'�D��q@�
+�FX�;G��Ycv�f�zli����+��i���C)>�>�g�S&���p�=K==.�Nsߠ~���¡_��2U:V�T��ZDVTx�Z�yZ�d��4�8�<q���h�'3��Y쎂7?1���>�O���Qb�I�'��X��N9Т�*����@C��m�J�Vй4ZR��]jF���ƴP�z�ZGJ�i�9:؂:���U&�[��=�e9�5�J��E�h��1酤:��>�?�u9e�6��ʝ}{{�M��fLV�q�Ng�����t�H'���=m�Glke���#r_x�?@�t�%n�5�vC�ǖV��@0��4s�:�rx�Ɉ
+Q�֭\uS�G.�&���J�N{�����gJ�T'�,6N�Kd�ֿ�n��k3�V�8�ug�H?�FX�ơ:|�r���⢘��Ŭ�(9�iUN���qTu�>�:����4���?r��,z
+\D�T���I�A��-X��xc�m����[9����U+���#�-�6��I��h3�YyV�]��V�I�w�{������o����|o]�g?[����T�4�Y���X$ �g䜝G
+�E&��Y-)��QBдः��#�z��t����5yJ@��vS�!�4����yY�
+����kN�)zt礸0�YY��ԭ�m�,��)RI�ߖ��魵��ĥ��4�N����Sc|}��mD�3�O'*8OR�h2�W>�		\ɲ�	R�RV������u��J����Zt�b7IIҮ��	-����)H��K���J޻�!�����]~��� �p={s����3vʌ�z���kF�9-�Y����IOr��V?��뢌?�,��������zv�����n�6�S��w6j?��V����.����*�ݨ���*d���7�VT�}
+��+���y�&�[�ٶT_�7Ҍ!ߠr_��C�94�vGhm8��2�n��Jܭ!������@Jzy=!eD���w|��tRٔ�.�����P��A>�~GA8��ݥ�-�Z�#�9��bJ�AQI�I����k�����i�@c�y�ӵE���|G\�~�Y�
+K���Y�ޑ�V�%I@����~�f��t�!�Uk�ơGgտp�W�?�M)*? Iӳ2�T%�<ʲ�Ht-�Oa�颇�Q�G�5�#�q�>��<]A��ϊ���H�у��G�V�����h���Q��r�n:ޗ�>4Q��R����P�ǹ�v�@ޚi\���_��vFZ֯�JR���IN5os,��w�.��&ު6V����M5�O�uO�wZ�.c$ӡ<�O�Q	�P��M��:�`z���i����^����?}i���۞��[�X�V�EZs�1k����MwJ��Iy�@ �p�M~nf�\����]V\諔��Jy�)ꋹ��qd�9v�'�+����f%6������@#�AQ��|dgL�d}���K�g�Q�L��	����?�{���17��̎��������
+F�n}z��eV�o�D�3�#(�@�r�,t�C�.6T��»�ts�؛�\���]F�ˈz�1J��C}����S.�O�gEP�q�(�\[�	%KQ����h���
+��ER�c�i�PS�&R)��ğ�C�O�q�>��m. .����̸�n�=����俤ٍ[�\rM1,�E)�\Z?uK�n4Om�պtT)UO������(aIRT ��Ժ|���׳wu�hޓ�w}-Uv�@�Mm��P='��:�m/�/.З�)I;UIufŽ���A_�jiu*׿`m�]¨5�f�-rcJo�!K��8�p��5���{�ٻ��q̥��BZ�R���N��~�m�����VE@��W���F�oGe8���Keg* s���Nv���TD��"�#̅S��\S��BP���p�Fxՠ�nS���bu���\���'l7�c#�r;oS�o�qn���_w�q�ZR�nB_m�!i��ۼ~�=:������z���+o�ug�`���S$��2���*��cC�ɳ��*h���Kĉ�@5$�PWܤ��Ƿm-o�.�|�k;sJi(�:�"5D0%~�Gƞp����cM���+���i����PZ^(��Rɑ��9b'bu�jw�*o����
+⛸��4�VDJ�\�@����_-Cʝ؏�+l�9��fn�������)�E[	C�:�*q$��,�u��
+<���9���DZs�#e�f�JK�
+K�`'�S���?G?�U��(u��!�9�+���N��X�'��*@ߨ��Gq�T���9On���s�K$g�a�
+�Cz�1m��89E<��U�����-��붹C�
+N�RF5�W�R��4W���#�����ui��^�e2ML�΂�~S�t����-�5��W���+�Ãʦ�<��Sߋ���\i ��-J'$��}g�gW�U�|�����ҷ�+w�޺�Iq�(�'\���hlv���=��*kB�k���8���Jj�#�$�8{��%�rƤ�tYu����#Î�V���K��n�3���8�D�E��9C��I�A��=�{c���\�!'���ϰ�lCf�e����~�������3�:��u/>����۽�mǙL��DV
+��S�X�{��e�WM��Kj���z�f�Wk���.�z��<�~I��O��9�$��D�a����ڌ��f?Խ��5��QA/��\�2��S��}A}��>v��j<���Ƚj��\~b�د�ŏ�N���K�,�qk*ށjR�pY�Fu�����~j'\�L��&�R��|f˒%It6�Iԥ(����/��u&��:j[�vn�cP\'��2��Z�O�s���)�/��T�ʄ��?:�[�Z������v�
+�ۉ�n�QZ�uU�'��&"|�ӔNZhrrHG	��U����.Kښ�M��*e�۾c��#��s��=���(�ʻ2����F�7/u*^�7������Gd(�FpT8Od{�f�z�4���퇁ls���z t�q�y@��=p��$��}>��Sܨ��_��XjEF:)l�%���������ê9^���	�&+ml���eN��M��S��[�R	�5L��,*K�v�i�d��A�#�w�S�\j��ok��q���R� h<��?Zsfӷ��m$�	�{�����D�8��K�ZA�9Me��E���	�qo-�6��T�U��	$��)2��)M�S�V.����:7o�k��~ZI;��*�&Z&=�)��&e-3
+JV�8��s�S�PW|M�Z��Т�@�4�"d�Y�6�6���{�j�v�ml탂��s�&�{��V�!Hn�G_NS�ҲR��>X��]G�Q�^+l���/�o��1�F��I��)H�N@�:���[���j5
+��U���d<䧝Y��%D�KZ��z4i��պ�YK�pd!r��ʺ[#�=��7�gO�e-��ܚ�0�^������F�Q��
+r��.�)��T��EIϔV[��~d�+��i��x��_mMѨ��R
+���!��$�$�Zz����3ir�V����S���Pj�궭�Y�*�*48Ӝi��eIC�!
+
+#�F��?�^YJ����^+sĶ��ǜ������J͘��[x���t=�yu4�KNՔ���a�⤶��E+ �(a=G��h��7�m��s�w��w6%�Q��F�+�TŽ���Q��[x=E?�8��!������h�nj��U �jU�-Ù"u1��m�1*B�B����ue�*[e������t5i�վLz���Rm%�Koȩ�"Y)a�y�>l�:@BxD�KiP�W��\�eՕz�j���I���Z��o˝L��9I�:i�6�}�I�舒Uί�r+�]ʴv��Խm��v�&��opb<�r�R�)zR�i}k�>c�'<�X�0�75�kŃ{d�������mԞ���Y{�)XZ�zT��:QSJ�1K�(�-JJ�P�'�����ï�7U�S2m�O)u�)$;��#K���j��.�O���N,�z�a�Φ�YI���bdv�0����PN��񡋼Av�(9���"��N8��N��z��W�6�7�-w�}�t<ʺO�%:�T�rzA[M�zք����;��E��y�%��W�v��MK���)�A-���|��Ɲ������Mt�<r��JT��$u��I���h(׶W4�V�������[��Qb�A]*iXr+�g�P�?�G��oVm
+�r�ԍ��=�C���)C�ˡ�f�d���p}r4���9W���.,��Lu�����	�@	�'���t�]#v�j]�.��%�/%��q�<����²���;���h���䊄��pAq1�uԡ����I��'�0�v_��i�D�}긺Z�l�#x�Vɴ�Jƺ�*�%��We#����N# )JmX9��21�P*+[�S%J9��N=��Fu�Q-�ԑ���57#tgJ��h�W���5*n|yJ��H(R~�I�\�Ԭ?����JI�$ϰ�U{�/�����~}jnE��Z
+�)O`��:�͒���U�h^�E2����W�Wf-e�3�<��e�ԥ$6F3��<z�Hӯ�[�V����e̐|��A+�:�KS�����^����ӋLZ�l���_M�:�xq����ק�N��P����,��u"6�s'Rj�-�89Ĩ�+��5�����Ԑ��*� �>��Z�*�U�G�<�i����Y���X�ӓ�9��i�/�Z\0C�A�gv�����v�/��4;�ͨo^�S�v3�]8�DR��m#�d�08��M5j[�%��� ���z#��֤�t?G�S�Vq΀���p`��C�(+�n~z����m��r�,);���R�9����"(����=�G�N��-JW»�������w��+�#�C��N���Uh���\�-ă�)����>����Ɍ���1�k�BG��=)�ҞD�d}tF�1��8��U���۴�[����N�vگ�n���D+l������g����AV��'�@p#��S�2BJS��0��W�H��V�\����(Q��R{�m/`�!��s[\L�*Լx��6�sP��u����ʅj�eGJ�%Du6sՀ�r=x����{���h_�ɓ]>c�t��o-�u�(����G>�[�.��\Bې�)'#
+՟mqat�^���5�@�{t"�CuN�V�`׭wy��ΙM�����J"�sT>�q����K
+��{�2��W'�Q-���{��u�Mq� -	a�>z[�
+�?4�A��vo���U��f�5�g̙P��rV�,�%*Q�N04Gi�Y���dBA�����ݴ�i9�2���Iۯw���f�D�i�����ԲS���:���G%��;j�<>�u�vF�L��z���L��G��H����R�B�Ŀ��G�-��v�m�t[u�.���V��~j�8���-��S�Ξ:�3��N%����%����o^�s��Ҙ0��Uy~����:�@����\��艷	��:�ZC����\yD�$u(� t�r��й:�}�Wę�!�t�}RTDQ�Lu�)�::V�XIC����#L߄�V�����nڽ>峘��]���)�RXSί$%KIAJ@�����{n�ޛ�x\r^�'T~H$(an(���1��Y�u�5ʼ����i��f4���F��Ҡ�uJN=;跋�k�;VV����@	��{:�G
+�!�r�I*��g�S�a��Ä߲7pi[�k���w$��ݻU��T*�8�&���!(/�l��Ր��D
+���Ե���hn,��1�I�T��HG��(-���)�I<`��N�O6��;�;_x[��eR�J�i�ji���ZyhJ�%4HJ�Y��m��J�ɿ��R���s����E�\��&L���t��PH�P5K'� ��c����zɆ�s���>��-L�Z�5C���FV:_�JX\�>�K6������}|������gldϘ[u}n<P��rN3��}'�g�����Z����<��OHV{r~gL8��F(y�-�1=9T��ܳ Oi�R�%��X t�^��-��I��g����2Pߙ�-
+��H����md(z�>[kV*���X�(r���t��!��h����%V�j�*��/n�;o}�D�:$��!���K��I8"���B6��܍�޺&�m��T���\0'�2<�1�4��iR
+��9դU��u-��J�RZ�U-��M��$�?-'��[m�:Y����	���������*����SnB�5�|�/|��]�V�|���&jcJO����T�IGJx `k�Srn�k�KD��<r�.-�������Ռƶh�� 3�`yiJs�4`�f#������(?�cM�ǟWȐ)�<f��E���iv�g�Ԋ�Ty���GqjAu'**�I=#�=��ʌ���R���3�?�:S���WC��G��Q�q=!X_p:�P�s�5����V�Y�nՀ�{
+H�K���l8�6�$dz�����ә��i`��µv�\�b�-1-�v�ZLi�P�CS�H�OV:Y��O�k��LǗ��g�u'%�A����z�Um��fS*Q]��	Q�HZ~%��|/6{������
+C��7ͷ��4;�X5�Y-��N��U@\V�Zڸ��"}�Z=!�:�$�R�P��p���t:ֲ�\R�XR"��P��O'���S��z�C������5vE�Ͱ�G�Xz+�;O�z�W��+�Օ(�YI<kJ=
+5�l��ë{��ռ���3��8�Xa<4/K�k}�=?z�˻�[�ll��ց˵i&�Vf+l%���E^YBR0s�w�֑�k51��G���Ϩh���])��	HǮ�Q�XJ�I��sC�ǣ�4��6�͋�5ڄeȧHb1}�����p�s�x�t��_�f˜͸��u��tG��R�qФ�:�2N�����?���w�K�8��������A�4��;Q]4I���'eȎ?����*�����~5�\�~'BA	 �5�t��Nu��ܒdλ{ӵ����Ka��i��bߌ�)І�i8$
+r>�
+Ǿ�%��o��B��۶���#�L��N�6����I9u�5-ݹ�j�Ȱ�ip�,�
+Z�ӯ(J���3�v��uX�X����2)ӛR����+
+gߑ�΢���4�Q�"&�tV�Q���U�׊�l����;�z�\۔�g/���%�⊦R�N"[�}Mqђp1��$��j�(Lڻװʱn�d&�\i�P�)	�	���>���x� �v�w ]u�)�C�?����ڕ�!�����G'�qh\�Y�2��R��)WW �CØ���m��<�Qb����+}:w;f���Jhgxj�Y�g��y�E�Z�롆<�P��!K)���ƶ�}�W��T֬�ۿi�OS�7�.��*�d��I��{��-�ण���Ї[�Nf������6��Z��-�����}�sͣ-.�6;K*� g����~cB������:���$�F�fHJ������]��J�S����?oZo�_õ��ՕS�fu^	Bd�B\�B�±�I:��*ya�%I� �1�^�����w/:,1qR���N~�%%H��Q�8Zz��Nyו�Ң�F��]C�D��֏®����U���mYk�y�eZA�ɑ ��#]�5`aW�Pڕ�+�bt#�Q� �mwI�5�(�k�����<��8@����|#�cBOW���*)�k@4���*�V�|BT��� u9�s�|�,W5\+L�
+;�G�M߬]��
+ePރ��Rʐ�օ�T�~у�px��셧�I�Pn3n�ڨ I�����J�M�q�ʄ��D�Fq!���:3�JG��#ԇn˼-]����=�Xf�H{Kl���[u�,~���9כ=��;�t�v�w\�K�e/�iQ�����(H��9$�.6W~�]��kv�Mq��eEw�-��;(Q���ZܰӐ��������EW�wn��H��ӽzDm�(q�.�܂��c���)�Q\�@���0�q�?����2��Z<x�E��J��s%�w\u��ğP{��A/m�6ݜܐ�F�V���g�,0��G�qc�t�mX�\+b��+0$�b{��W�Z����Os��T�[{ϫ<���ƈ�R�[riR������:�J��2=Ɔ�K��O=�sN��5r;k��n��!��*�GPjB�*a	(0DE>��!�����i��[��5-��̅bL��I�zGJ�p��;ޑL��{��{I��K���JP��g��O��%��n�d�\2*Q*S����Z���R_ �<��U�u5��u2	��T98Q�������ڱ�<ͪ�@�o�u3�WXp���o4�e�D�w�G�r�r�
+�eCSFuHB���%)G�ӑ�iq(��r:D��HO̠���N����骥k�SM����D����=��K;M��\���+�����H�?/QƑ9!$���M��]����ұ�%C#��Q�f�5)ja�jR�����P�Zz�A��5�!�$�
+h��s���
+��-���߇!K���|;���T9����>��H�J�Aҷ[��-�dwI<��4�z���I�O���0'���G�h��JW�>�$��?�Ғ"�L�w��GR�A�{�D�yn����1����o�Cޓ��XHH�tR���$7$��8��I�z��1��+4��%qIC�/Gpt��ϲ��塶�᛾:��r���K�LA �X9C�?1�'��MϜR�u$�t�)��oP��Q둍�Z����Pf��S�u)m>�QW<���Շ��)��(u�I֦��k��4d�h��!R���Q���d ���(%iZ:�N0Q�i�y(��:_��ESi�*�j�j�]��Sk�S�����}%��h��R@�!$1��3H�$-ԤeU[���_��iK��y�}`\M��X�rF�
+���A��J�>5�����K�:�?�"Gc���b)�%JB:��]5x(#')Ɛ������4M������g�U�O�R����к���1Ea�-vR���tXo'؆[�G�.50�7�^|4�g^eH���^;a���u zL��H�Ҙ4������ӝ#�xw7R߷)w5�h��Ը�+Ԅ8�0�Ԁ��
+�o�q��y��M��9��^n��7|���pt5���IG�,�9�pNtf�*EY
+�&QH9hˎ�
+>�����I��ZO|���e*�YԊ�K�ʱ#�������ѤZ���b$sL����H�Yil���>�*INO)�R:ߚ�Im|��1�|�F�r��+����7�P��8��z�Pm�"�~ç�k���]���ʄʗ��(��GŎ�t3d�[ZB�A�;��c9^e/f*Q�fF��S�[�X�Om��J�N�_�,���g+h��AA�/P���[�x7]%Q���0$�w[!,�yi�o�#�u`w�Ͷسd@�r�5��K���������'�
+2O���>4�;/Dn���u�s2��-�a�|���OQ+_�B�G�u��m�d�u�<�H��]u�w��\�nZ��j���pS��g�&�Z><(�Ŵ��k��8����9�N������P@�NyR�{�2ׅ_�i��O':q7's.���֫�I5z�狲eIx��T}I?�;0�	n�s՞t�l*��0��Q̵�R�v��O:�0�7�� ���I�2{`k|gZ��������@����Yin**�Ue#>��#����}δ���������'�@=�:�2�)����-8��VԢ�9��|h�QH���,�C�[J�JA����qՄ��yI����7�����������2$���^qD!�U�IO�N�=��ސ�Txԛ�c.܉@�i�Vq�)�
+Y��o�.蝷�Oa�t�h��F�W�'c��Ԧ�L���n;/��m�R��+J'P�A��V�)��R������E�l�\�BHLo2~��s�<��H&OJ�Ɲ~���ʕ2�gԣ�ʦ�z�RO�AXI�>�Y����񫪣sV�W��d�%-��Ԣx�v�n��رf�ܻ�-<�{�I��0Aaަ�#�(ӋO�QT��o����P������?�`-�����Zqݠ!7-�7;Li�C��j_���6,E�;wƕ��Bք%��;y*�$�;x�9\N�O��}��T����������pFx��t����!���w�k¤�H�E����)#��ٖ�����JQ'd�j��8���H��R��?/ޘ��޴>I�֬;�*^����:��j2��S���d3D�҂~�ڮ�ѧ�t�ã�i�|�#�|�#�ԭ��~gw�߰�%t�EF�.5E��A�DD�I#))Z0{F4S�/k^b�K+l�����ړ��e��\����?a�*�C�����"�c�.��x|�#�l�֫^�7C��R�0�����r�RGQ��IO��Ľm�X�7�2�RYZO�
+��t�~�fݮH��n�R�2�R.�Q�Oa�
+�[qd��JW�����IALԹj��H�ځ��é�t�ïGO���E-��$���r�T��.ۭ6�ZI��s�}?��|d%KJ0�c��f؈a%�*�RT�G����T�*S����a����T�����_)��=E$���'��3:Ԥd%Č������z������%	<�/�hF5��ҍ�A�I�1ܤaX���#��S�+)u(�Q�F�5[�5-+}Ss8�J�C��;u'��d���d�~Y�)�����e^�+�,����ԅ����򴙨��F��9�T~�!�f)��'���#�!����py<z|��]��oɄ�t�O�e'���a
+�\�
+I�:����R�<?pT��8�Z`���C�S���y��)8O��8��ՁgÍ4�U'��굿⧝��'(�u?M�ޜ:��ݵ@��PR�JzBa�.�]^T 4�ɐ���������j�?-��)y�Or{�[����N��طcFP��wsr�ue^����|�����r[�/t��h��4_"��ՖV[W��:�Rn��G+J/�2{�~z3�	�9���?EM�^Q<t(d�<h�4Yq&!r;��u
+?�Ԏ�);�U��Va
+CU�5%Iz*����&�!���&Y$b�6K�(`���#��h�fk��^�Y5
+=:��.:㑢U�S�!?w��K	
+NOV9�ӲǈK֕�-�趲
+@�oEeX���
+���Sv�a�K	V�VQ�������p�v�KC	�'_� �v3q��Z�	fUg$��Ԕİ?��U���O�����6�OS��jH[�z����j;V7�t����!�0R��m�
+:F��WɎ�MrK��uµ3Ο�o�w:x��?ڒ��QH�ƣ�7���}�}�?qV
+)���:�V��ݚ�RR���"#��t����>�H��1wԶ�j6ꓷ�!^O[Hqn�"��J[��r~z���V��]d��9����u�qSw��ȩ&0RZq%���2�S��8>����[8޸���	���	NT�A�kwR��2�<��:��K����{\��]Uٵ�}I���Il8J>�Q������Xw}��b,�����PRJ�(y#�Ë�i����U�9N�i��IC��〼�I ��d�
+����كr��ֺ5�
+Z���e_Ϥi�(ݪ�����ƀt�n��a�J�1�su*7��SP�t����9�4�yΧǠѫ�9"b����p��a��]w<�G����囖�QR�$s���B۶���Br��J{ř+Q,�q����!9���ѬH���BԬg��>���mԺcZr�@֍�f�%җ�����IW̍
+	L�T��ȆP)��A�h�BB)�F�+	�=����iknZU��R<x�ߒ��m�����	��V͞nה�UQ�z�҇a$��@iS��4P�J�R�u�KG��xOOW��Ͼ����*�[�H*]C	8�����ݩmm�Sfױ��[�^���'�T8����z3<��K)�i��+��(�7kl���<��yu��Lڼ������<�HW��{~�ՙcl�Y�S�OD���m����B(����Ze9��J��1�	����M�1iu��#�(l�#�0���p3����\��K�w֥��j\���>l�,Ei����n�z\��J-�A��DJ�[yN9%kCh�(��+�1�~n�˻���F?$����F��D0F�Z�k��FV�P>��J�}�������S�q���L���&I{�C�����s�{i[+o6o},7-��ӷ��!Ū��S󞺙 4���,(u6���$�@:,G��������w�50(|Qj2S��Y'��A����'�E!�!+Y�'�g>���z^]Enع'R��4ڌGTԘ�YSN2�pR���He#�)Jx�	ƅ�l޳%>�aor��ڦjv���\�6�Ӻj��q��(����A���^Z�������O�	��ՅP7Z�����K��H�Wc�Z)�$��ĕ�ĕ��ԓ�R�S��Evmu��, ����,b짏�jP=8Q"<�ej�6-܈z_�T�-�l����>����uҍ`Xf9�֨�4�6��u�q��c��;�����Q������J�X�lv*M2��eAt:�ҡ�/���0R�t��:�5Z$e+�}ΐr���S�r4����1Yj̑<C����+TyH$�B2��iG��)E]�Om1�s�Q#͗q̘�ԷpRy����qZ�תn��������x����V�=���E.2z#��u$��Ϳ��KKX���C+H��Q������Fޒ��:����:���Du�
+�J�09:]�:���x�#�B*@Tw,�R�[}](x9����P�� �$jۛS��]Yל�Ҧ�}G�Jps�s�5+n7)Q H��U��?5��4��1�$-�=�ɫrC��=��!��Rv�:\�,Bz��{�8�KfU��)+�=b��Y�����:U����~���LR�k�H�8��4�z����N�Ǡ�5US�)'E��{dxm�>��Ï�;��G�Y�������S��ԯE�ƵD���Y{���B	�J�6��A>�õP��*��:!WޜG�J��1��I9
+?�IS��RdҀU�qyl|>� 
+L��B�#�I�Ɯ8� ����'������5vJ��ZI֔_yR��-,�k�k�Zr+��~:}Rsb�=Ai�R2=S���x�z���}wB�9'���m.�e��*0}����	����ڽ�ųZ�5�gb�&�����(+��Y.F�[m��A8 ���[z��+N���)�Q�sС��AGGU�I��j�	���V32�~����V$�?���K*��3Yb2��XmE^���k��/y�eZ�D�ED�; �B9�7`,o�P�t����czo�$�뮈�OW8�β��i)'�08ζmxVJy��Қ��֌!��g�4����mƒ�H�����A�i5���@O�sn�dFZg���ϗ��5��=���	?>}��p��0�֙�*�\$kI������	K�)S���:���p=H�?LkzK�g���.�@��
+�N�]^�R��9�ʗ�%�t�a#�O�JG�a�!�������:�M��P�Ҡ���U#�mv�B`G��ڥhZ�[�Y������E=��:2�֜�������Z�����}rӰ�OJ�ZWh����!ú��XS ;1M��E�;�sdU?-)>�VU������ܤ���S�gC���Q�J���d�\^?t��a��̖�sp��6%G����f��\@ۀ�	R���|"��s6�\$á�ZHVf%B4`y���ͧ��Φ}ݸ�%�6�*��(om�i��J��6��^0������G�?iNF�_�M�ݻk��Ͳͳ$0�fE<����9��9�P!N����ӞU�k�6MBS�	<�V���sp��Z����%:y��F�<��\8RU��� y��u�Җ��ݷ��*�q����҉S�f:V�x�� =���E�h�$���д��M-��:Ai ��9� rT@��;i+rw�۳�ILT冞�����
+�uI�P�+�#:yw{p�R�2��V]�m�1�&3T�S*��pd�y8Sά�pOB?
+�G��	����q$�RDO�t;i6������dI�w���6�+ғ-������P�@��<��O��'���H.:��+���!��X�mG�.̍E+��U%�P�>�N":�`)�3����g�ڐ>+Чn%յ�Y-F�~[�Q�)�a�
+_�N}�m(�SU	^�����
+>�
+>�6�k%��( �?J�r<Ɵ�����&����~�<�U�Q�-J% %���R�灁�7u�	��.��딛�ՇDz���"B�ی0���J\JVm}ӎ� �iX�k�����^6�b�&��*�
+r�b�/����-�'ټ�Z�?���O�;��5U'Ϊ�驧Ʀ6�D�z�� ��R�$��J�	ʈϦ�4��V���2��)0R&Hd�3�*r-�L�@3��"yF�@`���]��nE~m�}�-��]Z�U�CA��S�i0J%���*/%A.p=5Q5�!��-!!(����ur�2/k~���{�9�Ikp�p�B�:(��`����~�CD�*=S�Ld�OJ��I������"�i�D������9y��4U�L��Nm:@�=j��wm����׮�/O�J���u��[hi����H�)$)�1(i*OQBʔ���t��eTv��J:"�*��1?��t6P�� |�yҷ|�%W<>P�j[�s�>~�6"��C}�x|��R���}B��Fq�q6;�aO�8��H�$�[n@�w5daI`��ę$I���K
+�vSnj�p����)m:��)	?�#f�e�
+�$4�o�}Gq�Dq�)��	Cej#�Ǧ�Ǫ��G�5G\��ڳ,e'���D4{mI"�s����`�*:8�V[�*,7|�Pq"X���_?M$�L�u0��	Êht�_�X�%~Zi�4�F�������j,��;��]���-�ѧz.��"��a���~d��'S�A.��l�PjJ���RO�Nu�)r�י�Z����q��!�6N��ZT��pc��d�s���[�4�T}�*)������A��:4�5ҁ��'��Rǈ��[���PBrₗ����A
+N:��X���Om�d!�8.�}t��t�d	�$�p���>����~�lZ���Fjpc-HS�n$�<���ݯ2xm���5��tM/�[ɥ�}��Kn�8Nq�?/��Q�\�-l<���(+Z����))=�=��TաyM'56RT�� �}Gq��j������o^����kjZORR~Z3���䅌��hm�q��}�c�H���dӹ�]����8�J�Gm�)��BFJ�<5?��E[�h�2=�'*J:ߖr=�Hq��G����-�&��3cۡ@���%ԜQL&>c�j��egO��XHar5�U!��'�Q+q�|Բ����0҄��6�t�'�Ump��?�؏���QC���y]�m*X�>�8��g�%n$�x]kB{(v�Wxki�*�RV����f��ޫ�R�Ϙ�R�R9Y�r@���ɲ�Y�>�O�V�+*Z�rN����Z�mG���ғ�%qcG�r����y��c���Ć"�f##
+_��	N�:�{�`�q�mS�Ie��ߔ �b�a>��O��η-2�z}��Ξ�y�RA
+��ԥ�W$Q~͋>�ǟ]��b���4������풒���j��t(��;��)s/
+u�>ٶ�^2�.�ُ�$��JS��ʈo��O�p��wY*�0�~�V��7�Hm)�̠>�5^kmIy)���OZHI��ϝ���Դ-�ڒ}Gs����c�����(У�y���DO���������u�bߵi�T�ҿ�:��!SH
+$|d ��z�]VX���Ֆo>!jw#��~�awa�e�:���?�4ֺZ�0�P�������(:W��gK�%�=>\�%'K}/t���P���嚏,�%+�'VS�K��{f�v�!�-9n%r�R(	P�_>Z�1�@������%X���4"v�dN�=��:��_@q1�ڗ�-v�����*���$ӫ�S�%$�)�V0��I�IOq�lB�[�Z�����|pF������Z_�+5���e')T1���aM���O�DU~��}�ؘ�=�R�Ħ��CK* |�>�⟅a�|f�m-'0N����A�U�N=j��(-3���x5_�S�۽��fDS��vab�=*J�:PI��:I��c����SvUbL�a��𶐔���������/f�'oFyu�f�YX��)H���o$)@��F��Tސ�'�6r�H|��M����%xnmU��H#d�w�5��t����2�m��I�� S���5KiĔa�u6�>�I����ynV�R�q&ƒ�c��u���I(��[��x���J&2�Q`�{�;�-"�t�}���r���Lj7�x�� v�Yv,_6sw���G{bGJn�i��ܮ����Qp�1�49���֞���k��T�t^�;yH���.~ɨHl�0�8�i*q]��U�G��tIȗL�"�g���)�� ��$�2	z�[�(���ܩ\�\�q�j�6���W!�a�BS*�e��g��s�������\;���+�ᔕʐB[a�t1���i�6����v2N�;b<ڮ�[0i�S�i�@*(���>��s�T�IW8��no���v!]J�D�&�Ɵ�B��� x���N@���*����p|���@��4�J�l�f�FD@Ҭz4:5��Ъ��.K.D')���O�V�IK��he��z�G@!
+	%Iƪ�|XK�g�N}�4���Ǜ����B�H'
+)�@$g:7��˪����7}rUz��	/�^z;6�F�`���434��_�/a�jc����o�+al@��<����ًF��IQ�OS����1��1�GS�6�C���F��L����8=:1���q�a(����?��i��-��M��L��Y�
+�)���7��`{]V�_�Gn3�;<;�_� ��m��j٢��q�N-a(k�@4���uZ��cE���:�B*R�������?ٳ
+#��b�@P��H�aD2C�V:Gϡ'�CgV6nȾ����{L�/fRQ�0��t���u-X?��$���X��HH.�o�DU����a{��Q"�{�\�w��؍:�Kjơ9����)�C���������l�ۂǡ����E)D����~�6<��z������^��
+���^n��孊�f�N��2i�J�e��=�
+x%J ��y���9u��~�>J�̝%Jyը�8��V������[v��ք�	� �ԒN�_6��ӂ�b��h7���~l�O9Y	��ƍ2��)|g�R�2�y�����'���~y>�UI��W*v��:�t��m�X�o��k�R���y(��r��]�}8�TzFA����h6��]I���i���0��5�jl>�r2���Mm�jOƊ�!���Wrs�G�>�SǥF�^{�D|#�4`b&�G`%�򵴴����x�h�Ɋl�[Sg�1���K����W�7��c:F�%�X���8��mAHZ��;}5ȼ��'$�ȴvޭu�[h[p�la�
+�U��	�	�9�D�^{�\��D�Q���m޺p6�sʊ�Hf�P�GC7<f���� %�Hʞe#��r��eI�NӢ���B][�	iR�NԒF���t+z��&�*�>+�u� �-�Ğrp}��N�o�g�U���&[�p��[K�Q$��9W|�5{��~�m����2�N��! ��}w�%k��7]Ӊi̑��D�oG�N��1#GS�h.���<̘�CoK�m 0׺C��i�v�����l�g��mor�t�m=pX�rϝ	S�å�.:c$r�О3��m&k��s
+�F�A�@�7Y�.���-��y(��$s�Q�K�-|�͖'(*$�<�l:�����.ÐCΩ��3'��TPYS9�)dud���B�#G��'��VO�:��{���(�dF+N��&ї]�.�������
+��\q��P��mHq�����z����}i>B�Z��Aʏ9<cQ��in�VeK ��e�(N�Rt�S҈�B��|5���D�N]�:I�5#nó튢����G���S��?V�NO�#�D�=͠ñ�[��%�n�!��0�<�<�%(IW�P'##���۾�ً�%�NB�2�4C�)|2���?ON}+eeU��u�v�g]"\\����q'=%!k�����'�U�iP$儐`��ʒ#(��5��_bΤ�T�f2&Dʀ��A�*i��oH�+�j���z�Z��:Բd���t����	��;��ET��^ΛV�H\Hi��˒U)M���8�%Y�:�6�*���5�g�z��Q4��%���ҥ�%K���diAI��^�&�*$E�:�%�
+��)G��%j��5��;��P�>�i)'Y�V�$$��1�k���c���U�u�$$� �}�%6mS]�x2��\�K��>�E�֑��}4�o5$5�/M�����PZ�t��Î�-I�P�R�A��n&���BP�����C��!��4���C�E1�[�x�p@Os�m>��p:-���m(A3��\��5��y�i����� 	��z���E���KD�*���U>��KHK� |���Y�#|I#)W�z�O	H�.}��D�O��������d�PX���c\�t�\ӯI�gG[E:�*�ӡE�'!ԩ�
+����4��%.�m�>�1�t�[�s� y���s�5~`����B�ޫ��.ԒT�Rv���le�dQd��~UB����ސ��Ũ�#�$���q�C�YJt�%܉��7�����۠����BF=;jB��i�~$`F���ݑfЌ���l��=���-2���AP�ʃ���p>�Ow�c��#�s�]9wxᑤ���	Ӷ�j`*n�6��*��������[�G?��*e�6�,v�g�Ye_���8�j�E?)���##:ԸBs���RU�
+O�#�G\T�����'[�����+�N�:���d$��k�R��T�������_W�VT>"r@��Y�3K�(Қ��*Aҟյ�ϩ����}����w���aX�G��Y�.468�G+Z�xCiNJ��;�M��ounF���5�G~�r��a��>'Vy%J�% �K<% ��׬��/�&��"�7.��M�q%�U�B,rFQ�b��z������꣰��
+ת��^v<[�P��v��(��˫��z�%
+J[T�9����@[HJ��ԗ�2�c����3�;���N�D��r����$)=��P(Q���j�>�IVm6��xuC��X��R�y�q�tFV�ZǢ���WY��~�T_ j^���6��}4>�ul��-�H����s7��,���Eڶ��nM��Զ���u��^���פ㛷�R��6V�N�6b�ِ�d1>+�x�r?�[���~ð	�5�%�����/*��S'ß���b殞�t�/��ML������9��,��R�Q�q�]�B���hO�>���U���F{Q�.�9�������ژ2p����*���dꔮ	��E*�d��������;�ջ�m��^�'�!?X���´Eh����! g8'�L=Nh�r:�8Bs�?�5�^6�$�4truQ�="��]� ��Mt�#�>����JP������	B��(�@$�}d�����ݖ�.�
+�Vf��,4��i^���}/*��Rˀ��`7��An�t<?�&g��_����G�$wg
+z����W���'u����3V93�A��RI�q��41�����a瞜�u�9KIe_
+��)`�N��&j����3�&[�a� {$�#��q)WRߓ�:�و ���<~J(lr���'���� mI�O��`�P��tc�O�������r��p���x#��D.���u'�Ty�~��RN�T�+�VHR��A��ۚtx���d��rc�p�P��U�>C�ڃm8�]=9B������w�R���eE��G���gN�g�����9�m�q<� �K� I�������V��.$�`�߿�S�����Φ��b��iN̏*�������`{��t�3���u�6��1H�
+��~�(:0:�PZ���J�B��O@�R�ĩȌ��e�`8�	�W��K
+��F>�{�m_8�	]����-I $�1>R5I�*�4���[�뛷.�F�t��B6��yS&�spܙ�E�K`�Z�Ŏ]���RV��.6����J=N8�4�����ok5�Iv�C�Lu���-!!n�|D�;:M!e)� �v��צ�h]�
+�X}T���q���T�M�A�'�i�i�#m�`��tV�veBP��J�9����R�-�-..5T�& o'}���%qv�ʼ��ժ=U��Vħ��	�H)JR?V��)J�9�ym���m��Ԯ�HC�䅴���8J��V5���ټn���K���8�"=1��֔4=c��������ۑ6Ϯ��9X�.�uE��  ��'����T3���kq�_-�	����Ҍ��t�h��3�L��e�I�Z�t%ee9Q�e#m��}���y� ��ƫuPis�"TY�������D+)�P�J�8��]ߓr�(�+�HL;�?t}q���[q#�AI=��#7Woa�{aY4�*�W�W˳�)��^Ki z$y��O'I���
+Օ}��b��wR#js���*d���i��u�c|_j^[į�i-���[�QJ�i)���k�C`�]9�P�9)`�t�4���4ԃ��vl��̔ӏ���+Q
+q]#'Ӥ.������(BIV�G��|���J4]�������5�V	�(6���5�Dn�IU5�ʈ**h�N�G��|�ҸK/��첑+Ci��Hܚ�YK��r��IHO0:�!x�"���hT�jR�pT���~]����p�n;�UFpi<�YCM���9'�;��t�cg\,���-�Is�zKk+���RO9��D��O�����"�5�]�*�T�l?z��k�.nK7�2��`?z0d,ip���0U�p�Ih���r�iI)��,����?u>���MB�Hi����/*tM+Qq���2.GZ�R�~��?^�¿I�藦��cG~�	��|��*�\-�m`�m��o�=�?��c*IOs��!��ZXUvȹ�&�xSM*�-��޴�gї҅+�MN]YV7�w-/���i �>�)��F�i>��0{�tU5�M�đ�����.<�֢}z�u�|���������Q�.�.�V�-��]8�9�jy�[̫�Ķ�:W����A��m�c�����+"ޛt\��Z}=��\IZ�;`$I��1���o��$�E�β�A��7�8��Іb)kH)���#CgG��"��1�T�캒�����%@� �b�W��?3����{e��F��%=�������K�d��sr� �ڞ�f��x�ا7�e�o<�b����]���<�i*!�R�$��2[?^��Í�"㽭��,�MLD\t��ʈ���u'�Z�<1�=��։F�[֍2�D��.�N��H0㧥�춐��H�	H}5^?j����nfiw%%���O���kB*XLhiE0+�	qƔ����Et�)l�^�wnݷ�rkuʔ����Dh������6����3��?���HJO'^�~�/��ݿ����I��>�2S_�	��%�d���z���R��9ϵ`I���ׂ����������FH�Ԑۧ6~/��W�$�5�3�B@����zk���L_�m�cc��V��S2�Gs�b�5�58=�����J.<�Rkf¼����̍��Lo�X�o�*M�K(_R�TZq�������}�%�M8�O=	8�ʼ��eJyRd:�y���(�J'ܒO�l��JI	��8�CE�yd���6�z��6W�ųz�_H��ζS�����ͥk��4�qc�>a�$�!�`�q}��?�R
+&����J^jb\PJ��Y�))��'G�U�n˲B$OE2�	�*�=��d`g��~��H޼�����ۋ'qw�ov�ޟrV�o�F�K`����	�#���Y8��m*��e]%W*m2H�cA<�1'�Ƶ���:ѽ�yE�Sa�6�I�)��9BJ�i�O%�U��+�4�<zʀQR}:�)�	�TS���ol}�������G\�����-�Ց�R�qλL�1��%s^�̲��+ʦy��	QQ�Zۉb.߼V��@9'aʷ�5�%֜��·&B]k��{�]}�h]2(�E�nV#�=�	Ȳ�-���|��Z�R�6�J�TjPb�\��y�
+���$������q�।�*L�;��X%'�'Z%Ť�(��3Ʋ�ZOB��f��BFs��(�fkp��ad����β�ZU�=
+w$��R[�$g$'�@}u$������~���M��LEBm>��R��֔�/�����e-��z�JHu�)��A�Ůp��snFa�����6��:l����^ i1"t"���B���c��Tu� f� ���60B����@�GQR#����GT��})�������*[M&8�7��G'���g�z�D�~މ�xÂ<X����X�pH�[,�}�u䅥�H��#�@�i����^�E�W�"�"��yT����!d�|KI���m��C��P��:�P)R���������y�Ɵ�[�cҩ\ʙ�!i
+n4V��X ����j޻ĸk�p
+���r���5�@��7�	��/���r�I$#���j=���jl8n��UȊ���:�p�Ƣ~��n���o��m�RD�2������/]�`�騙qx��fL\k^����.�C���p�Ǧ��Ev=�P�"��TXG�"A`�=�QJ�$�9�,��{���[��|4�D!:sQ�?�jj��켓j��!9A'*@ӯ�J�W��l�:�>U�S�^��V�BDVL�#��%%??�M'?��]R��k�&W���e�s����ټ�.�*�V�1�B����2�U���#OJ�:�]�*WN��>{��'�TN�]����Φ������AV�J�;.��8��
+ܺCs�m2O���)){�]o5;��f��sK��������a�{�軜�?��U}(_ ��;䓨�x��VuLB�?1Z��9":'��ےy�i��.d��?*S�Z���ΩjQ�$��f�p���`���qD�/�
+w�,�\&�+q_Ե��L��S��w].��s_eI��¯3���{��Y8�C�V1�O��g�~�/��ov�fQ�Ukqt���<��2cJ1���H�c���4O@����Iđ�F��C�J�)Q�:}`�����Q�(���3�i��_�󧞷a�VY�Wm}�5M!�Ԣ�:�kJ��>料רʠ]p*qϓ&+�y��)*
+I��5tRoݛ�W�0�&���G���������I�2ꔨ���e)E+N	J����fX�P��P&|�&2�y�t:̑�bKy�����3�Y�m��]��J�:�]
+ū:��˚�fDv&(�R�|��c���&��^2�qwFB׃����K�캃Ɇ�9�I[�q��-�vƜ���4���w~��i;�c��*mZ߮�_�i�oGXu�캕�N���x��]���k��~S�ũ0e�u*�[C[p�|��5�
+�R�3�k�����TO�~@�����Z���,�����?(��~�w���f���E2��r^QR�iNt�䞦֕g�9פo�/ó;+�.�Y��o�3V�V��D�RL(�/�e��{��W��]߯���<��ݕG�vX���A��fDd��#���H��# |�p@�f�b#l2�Xa�4�`� `$@���/#���`J풣������}uV_k�E,}��R�P���$v\y.�-Nݻ݊6�n����%"D[�j�*Z���F�>ɵ;��
+�i�����b��-�z�gD��U�g���&����g��q-���QW��%�K������UOٍ����^ ���,*$�����o)�Nh��I��n�vB��D�D��\RR�a �pI%D��-�n�,���Z��.=
+ۣ�n:�5��Ҕ����O$����S���M���l���v�Y��Y-\u`���C��덎�-�3��k**uD��	Ҭ�(�����s�C�c��Pl���t�=R}wi���%��"$���^?��*��1�u�s�K�����{�,ٝV�U?��S�Ǥ��b:����Xp�9���GbHS �<�*�Q������I���lȨ����W�i�Wܩ�W)��zYO�{���Z�c�_gG����b72ċ��P����e��%���-'=�I#�G�����%����{o����m�[g���?-���ׁ�:�ʔ~@a U~/>Ԗl�֧�>�s\1�1j7��~�;�]%�L�$,+�5Yo������qnN��;Չ^�|2߶Ԋ]��z��~Z�Q��%��[z8B�G�^Z<^m���9o�#n�
+śN��ME��Ԓ��֤�<s�jGJ�}pN� x)��OFډ;��ws�����i.Slɨa���+8�[m$HX�tKi���zH>�fl����6��G�Tm�mZ�+�ة-����(/'�GX�β���)26�(��;��l����_����pܑaM��#�`�R��t��VB�N5�7iv#hvB�n���&я�t=&4p�r��!yu�p	�Q�וM�|}�[cH�j��J��Ar�ש�i���~��$�4T�`�ԏ]z��2$
+;�fHnH����}�!�В�-J>�I�%�tMe"i�ʹ�CKbf�n�b�!
+r3uz�r@Img��)I� j>���Ou��-��ԕL��Xa���Xen)])j�$rH�לo[�]�I�����CS&ь�G��4�[Q6����P���A��9�hW��T��MU"$��E�d`Ȑ�HSoO�BH
+��} �^R%U�Ęl�#<9X>%|>U��ڕ걎��
+�`ty}'�u�?OV:��JӐGb��Wo��eE��4ze~�Y�=[u��Y��d�����JA���{�lxq�s�U�-��G��hP��T�I�#�=�U�(��G���ٛ{�{}�6�����:]�V�9���T�����!\��W��#��Y�j��ћ
+�c}���E���h4i+�Q�!�R�1q�%��:\Q�����axn�R|H��'�ߊ�zŢ�k��R{��Ԥ�3�=R�~��������Te7��mל�]NTw^m4���HB�P�-�>%�X��yY[C�[��Ա��o���l�a��!��;����JR�)d$�E '�6�(|GZ��)Vw�R&Վc[�P�K�Y����+q���R�[�~*|BU���kUI���X����o��R�t�-'*=(Y	J�������}������Yk;�F�(Ӣ�"�����ux)l�)KiU�m��X1�4�n�ؖ��OA(b8��^>'�p�N��eN,�~@`xC)��^��`�����,��j[�_=*z�FyT�cG�C���S��o�����NV�Q����s�&@>�o�՟�Q���ڭ��K\�ZEMgwo�S2�_�C��8)��P<��<�+����n'�[�x�E�E�n�{ɥ@��`�dd��Z�Qu������S��c3�f$���#-UW�+�����߻u5�v��.4ɋ�$R%����x��POĞ�����b�O|�%6��ٳ�ڢBW%Q��,��O�j��U�)�T���%�[qTT��p�W֌*����"SH?��a��W+RԢH����m��M���;kmŶ���C`��p�~'�Wr���� �&�55K�Q�4�z������1�$�-BB�'�T�$���l���cd��)m�zE�-�*J�F�Q>�)c�}1�k�����r�������R��2�w��y�%*�a��A��R3���x������n��E��kZ�+t�m$H����r+!n���K@g�׼K���zD�%|@����AS��>]u{��J�5q)��l��;����./8�I�i���'*�_�J�2�*AaO0��|Ƈ�0q��H��'^��`��^|�ۀ�ͦ�,�m���|ڌ�R�Ǩl�����׎y��Xzcϭ�.�����ĵ(�J?2I'DF(���!ז���r�w(΂����).{�A���"�Z�,G�b緞���)�rҽ��I��K�Hm҅��s�1����[�d/g*��X�
+Y	�R�6�z��O®23��:��N�x{񩶳+{o&�o#q˳mޱ�>y�q������@9��Gūt"���>�r���$'�i��	@�����,f�O�=��Th�*i!�tL�Qԣ�=��v�qj��Fz�S������R{-*)r2��؅���q�-�2�N��A����љ�5�(h�+KS�$�\ F�èBA':�;S�w~�\q�V�!���j������%�$rV�������R$���;Q�6nܘ@��
+e�z�3� =I_��i|G���`��ۢ�7}5�a.S��O�D��}���EW���Y/QhR�����U�#1[_�b%C*�=c��JFb�N[�U������QRԣ��{��Gx�C�,��~ï��t���10[^��{vxX��:�o�R$WaG��A�ST�OX�P}�-X��QPRR	�K*��lׄ����	�����Wtjq��>��e�K`�* �y� ���������Sc���h4�T˦�����,�%����(V<���z~��­nǈ�+n�(Q�ܕ����)���XJ�8����`��z��-¢eG��Tm���!.�!Ϲ����ٓ��A��sx�܊��p�2g�j5G���\e�-��.�$a=)o�~!w~�x,�mԚP^�RV�s.v�5�7��S�o?,�sl[�/m-�:�`F���Si�'��Xm-���A?2uJ�lN��i[o�����J�k����S�V>~{�� ��3���Z��TJ���߱��^�O�LT����J��VV�#,���%���������u���e�!�ݭ�^��y�*E6d(�<�!���BIʺR�'�Fub�:<\B���K�Ii�ڹr5�	`(F�ó�G�����R;cZ�eJ&�_�y�mv�&��j���]�W�����sj��At�P��j�r�Ƚ�E��}\;�%���{܎�3�(C����q۶��T*�*��:�T��R�2C�eI��q�/-EkZ�yR��I>��ٟ�K�
+�����y2(֜6������ z��/:�yr��2h��F�'i<��㗄i;bS���3%H򣏩u��~�?��_��A	��������m���$l�-��#��_��3���C���mX���μ.���Ҳ���Pd8��Gퟦ����(W^�ٗ=�1���V�U1��ʙOHO�GpAcI)!1����j������6��
+�
+�U�{��WM�92=1jR�}<�O���d�����ב�����G����ކ \{��K��CJ���蠯���۬|��Oǫ4f�mA�j�J(����ER���5%�NE�$p��5K�9>�:m6�Z�/մϫ:�Bs,���NP�nA�>����8�Z�d��ѮZ-��Q�U��jOS�;}hD�HK�u
+��ҬvPP<�\}�{Y�"�=�ٽ��d�(��߯�5�r�Փ:^}�'�(��=K����Ӎ�a_v���IٴJT��.juB=��z���ܐ��I���J��y�:��W��:w���`�����u�ڣ*�N|9��T�:�	<�:�� �$�I�I�*Ex�Es�����~�+Uss_uЊj增�Ѣ�e]kL`��V�#.8��RBq���;v��xr�v�wT�.��a��T���f��W�N���V�`t����bƣ[4�1Pi�[�ʝ_S�<��r�(�J�:�-��`ڶ�����j`\�\��S��Z�jw����Z@!���u�	#��AQ�Y�
+�}������XW����?�����?���������x��B���:���{��L��Ž%.%�1��(e���#��dz����x��3��dҮ��^�|�@��4؎$�ˊB����(|����0Á�w5��R3�g����7����:��ۣP�"%��2�I$�u8�V�98-�wz�N�=��Y&ΤV`���%�T�i�#�Ӿi6�[[`(�V�S�CT�G��+w5>�J��J�:Kq�Č�[����9*R�{�z��Q�r��k�\:4��I����yT�D���j��`(�c�,��1�$E`54dύ���o�v����(H�Rԣ�R$���y������F��]���n���u9)E~��<���;�(
+W���K<���i���ǆm��@m~M�Y��C�I�ғ�) ������m�v��}��1|^5ۧ\��������P�<�{ˡd��鬤e3XQ��ֆ��-���m���c�x��S�'HW/Jp����G�a#��R��m�v�nM��k*��m�Z�Kޫ҇�rq��B��Xo!.c�ԓ�_k/���y�Q!��-��WR�2��0Ar5	7��𫹛�]��{��~�-S*���91#�}g+t����G$��I�:�R&N��	W�5%��I)�k(q��Ym�R�[T���3ߓ�\�π�˭9K�JQ�?i�55z���O��Ou7����i��o)W\T�Ƿ-�$W�1�����)��.�H��
+»/���KCr�&�^�T۝J��U���g%'����'<�Dz��_���?l|GU�L�n�hn����)�k�
+z�O��r�I����o�G������h���4(�'���\�@w��]��c�����)a?����{۽���
+�eŵi�����7�֫�9iC�JG��%��⽁!#�8�ֲ�����܈�^��6���PPn�ĥ���%i�����]�ٛR�C��.�cѪS��)�PC��%g���$�:��<y#<zZ	���$OT��p'�!-S�~�I�|����_x������9�st(A�����G��N�q���a?��m��^��/M�>تd���m�S�y,T���Ԅ��Kϐ��g���J� ���>�����܍Ͼ7[t*7e�r�.JԹ.�W:b�L1ee�B��	�Bp��HF�[����������"3)���G0�q����@{gR'h/����4[��S~�W�%D}�aM��؃����|�y�A����g�E���5&
+�Q#8�U+N�~���I쥑�[���q���e�G+Ib��������@���r�nv�5s��gP|O��07.m!�פ+muhR���?y��V�в�{�=s�너u��(�ף���dxy�D�����W��Ä���I�rC��+ZJ�A䕕v�qr���9�5����ڜQh�?n���
+J�vԄ���C��C���޸������l��n�m.��Vá�=NU��w�U.�e�9v֜����F89:�IL�����g�@���vf��֣)M��J r�sd���Fu9�]�s���/x*B���Tl:�1�b:�f�9U����jo޾wy���]���NT�)�F-��81���6��l��Ƭ�N�2�7Sa�~�{|���ռRn��z�r��8���՞VG�Gۺ��]U&�R�=����������h��m�Wƭ.4ȕ{���S���9��4��F0���X�O���9���l�!v��G������N�m�H��5ţ�5	�H�O�#���<��]uo��bʻ��^�~��b��_c��2C�\s��j�B�)+q1�4q�A�2{�9��\�z�qE҃ iV$���:�i=�
+G�? 2u�Ŷ�/|>�M��V�R�S��FB�b`#���m��ν���=H�o	��j��n�4�^K�K�_��B��)a�Ov㥾~0u�Q�W����P�!)�/�J� ��j�MQ���V$5i� ��%9K�d}�8s�~jVG= �2������n;�^�\���K"\��m����@*Q	eD��7�B�����w �L�~Zk$iI�Og�K+��wm��D�+W�>,�+�d�B��ˡ+״gC�[]D�=�N����kj��q��T��T��RU�"�@H���`'��9�lT?�f�>�*�@4�b�o�@m
+.K�&-�M%Jc��5��zH���F����[)��_���^9�k���Zւt%_�':������P�d�d����E4���IPm��/�J;u
+zT��-�Q<��NO|�ņ�Cޏ�t7*�Զh�����ns%�����h��QCi%98'Q��Ǧ���5��jW�?��;�@z��D�-w\��n�ϓ�2揓�C>���JR�X�!�cK*ͬ���z�ϝ%}�p�P9S�>�H������]��Z�`[[mǖlJ��u5����.�f�h�x�T���ﭧJ�ĂPG�Fs�ӌ�Y��EmZl��7e�vաS�^�}:|���tG}��o�␜rtMd�e���M�f\RД?5j%M��h�ޢ:����Ӌd��=���P\[6�qS�y���J[�ڜS�u!*KO��6a�{�K�'M�U>`5�v��QF��]�rn\��� v���Wq����د���v�8ľ.Ыz��VaO ��@�Sx>�q�yBSk[�	�q�=�f[���>9?���#i���O���8��J�0|�p�Q�����J�^��4��A��ㄩ�A��s��X����->(�!fLt�Y�8V�����!@����ʪ�0�_�AW�g[|�����Rq��mq�6�M��?e,�i~A::Src��ÔڿO�mi?P��G��'AO���������nu����2�f�6z�������Ѫ��5
+ȣy�"]RIRR�BI!�Ҡ����} �1e�?<yS��h׶[I]jV�ס�TaHK���8���G�V���'�'��ј"�ۉ����s!��}�)�1�>������ŷ&�6�5h��]�I��!�2Tڇl`q�����ʞjH�7�M�:�87�d���o�g�G�5d>�+qKR�Q*R���D��I�O���n)C�$���F㟽���ά���͹�me����W\D?"DԨ�V�Ղ8�8�Зp�����A!�5��WX�C$$$I&y���5[)�����ر-;Z�f�iD0�<�#�H��T��ZG�%a#�>u�����Zc@�XT|R�[����}I�,)ԋ6���ӣ���Z�cD%��O?=@��;C{L�L4äVY��-2�KM�8q(�`=>�^��W��%���u�=�s�+�"�⋁i����r�ە��Ď�y���ส�J������A9Ǒ!
+�S����.I����#]%	M�4��	�nQ'�3e>Rԇ�K�dp�U�*|����{bM��KX<�p�I�S�m	%k�l���ꢳ�v��6�R�w4�.\<����t�g~~�-���$Ҷ�2����,)Qhш����|-$1�5F[��z|E����cө�:WO��I�K������c��T��H�vl`�i�e�KD�ي�x(�=x� p0G��{�iX������Z�1���K-8�Vz�R�~3ҜeY<�[�߇�����%!��I3�h��G�\�Y�9r��ē�G����=���t]�*W9��}A�Ny��Dz[!/I���4�\a*Y8XIo����֭��;Qr��G�*�v�a��y�T���B�8����(q�/��bU*�,@�"eGTy!��ߜ҈*mx#�)9��"}���`��K�'<����2�K�;���j��@��i*���fҖO�uA0=֣��S������u�տi�'�U5�%Ċ�)�O#۷'&z����G��4�]If��WB�����j=���li�ky��q(T�ʵ t����T�g����l��c<�k=�}tigi�!%N�D$�0+����N��yDޛ��l�V��j�g�Kh6�k��^�R蒂C�YTy������`R�~�'O>�}��{Om�bxt��Xv�f�q�.�@}#*i������+Y���5
+��^�*C�%:r������j�d��	��d�����.f��%�v
+�#�]���@n`�����Om�OΜ���^<ʝVt��FS�q��uN8�%JQ�'�t�L���9']���e��a��O�}Os�U�+Lcr���T�^���Y7l������8дJRRIW*
+ �:�Vq��r���M
+5}o0�!�����������*j>���y�)���o�N]^��n�Ҙ�f���g��zG�O��:oe۵��[C��	6��T����F���a�g	+oBH=�N��M-&cJ'mas~%���TF@���?[���%`V�S*˲������3$��\p���O=O7��T�h§N�[ne�X�I��j{��\ZS��r�Մ�I�O��_�G�:��&��)�9��c�\6��JiA�HRP@����[wߕ$j:�7�#�R��(������ոw[y��5f{�*Cb,wR�L��"�2y*��*<��ܝ7�5R�%M�`H����EA�G�].ĝ���G�:����}�"U�ВV��#?-&�w�r���_�!��)�[FH�x?S���Y�Z��x-_�ߛ꿔�?�9,�З'�u�����Q<�c��,��+�l���%9�d�ӡg��v�ܖ�_��P��, p�:�>�ƛ��U��4e�wPSr�d8�X����s�&�[z{+���Qi�0���o�I!�����������7���
+R�$���OlS�&�(����u��RZ���c�Vܚ�Z}��OPDt�,e��ĵ�i�Z�m	j޵i��0���ǰ;~�yV��sw�/�j�JL��B����%N��(��r�8#JC1Ē���P8ƻ��0�!�����s�t�c�0�o�4�P��:�,�EN���w祕!����gT�@����k�=MP��>ί!,:��� ����5��u�GmN���BFJ�8k���U�>�G�d�\�����})�G0����D�L�\pipYT�r^KM6��D��2�=���5��Q�̺&��JhN@�!�
+{�s���7d���o5u�R�ՇZ�dX�%C
+X�'�L��ӫ&Rި)\��>.��k�x��4/.��S�����Ukp����/���U|��G_S��-*�.%YR�TNIϯ�QKĕ�I��M���̩e����8RI�	+=�������F���U&��]�5��F�?������9���2u׸��CR'T����D�T�`��̒tϏ��*P�,��TG.��<�{�.ƒ��k�Z�_8��;�}6�k!�z]"�����"jU.D���C��?�Js�	�Nf$=��'��h�B�S�)��c�,p8�!?韩�D��t+j�[^^T(�y��2\pՠ\��j氲N�!+�6�1�kVu���C*�H��A��[s<DN��V�l�(tʋ0��.QuENt���T�O��MBפ�l����8���4���]ɻj��ܠI�%��]�QP���+�J˘'�{����*֦]��$��M>Q?��>I|���n� c8��jT��1"��=�b�1+�8�RI"@	�7��&�k^�f�ۚm�3�����B�R�t�(c�9�+)�-�lִ�w��q,��mGa��e�t���R��a�;�������NS�v��DRi�C���,z!'����뛆��/��\�>c&9��\��em�],B�[IX��Tb�hS+^?�6�h�U7���ٶТ�v�#�juO��9Ҁ�
+�@�ډ I�s�W���g�ug����Q>�)?��DȘs����.�mXs��LV�I҃�M�7�9t_d���`mh��J^�9���ks��2��K��y2�J�*P_�OP�m+a0I
+���]`�!D����A�Z��c�mA}
+
+(pG��[�9�R�v��*Q��wn�w�B��#��XI��f)�$��X �s���z�DxW-�!�Rئ�'�����H�ΐ{�f"������ղ����ޣ�B��W�RRť�e|>�Tc��1��'��ǯ蒑�k��7���}:1'�~��)�x3��F��4��ؓ�O�9��/�^s�)��=��PW�ͭlG��$EK|�n�'?�Nͩ=Jl˩��(����d�S�j��r�7.��j(s�9�Q���(�����R��,[$�����[�w���P�S��l@J����@�F3�s�J�fի]o�Am��:�ː��b�;���3�4>Ͳ��S�Hu�S(0���Op��=�}�n���*-KF:�V�ug������{��'��NI�Ø�����Cg�H0���#���*���a)l<���9�Ӡ�~�֕*�&�a�M����Q*��z\w�Ia?�{�p4�ik�'Y�$gA��������7��T��L���`����J��Oʑ��S�L��Qf tP���aZ��I��du��	k<�I�5�HZ���Z��M0��ֺ��}��KD�䟞�����ܔ���AQ�B	JAW>�A��J:Z>�����#�:�ֈi�S�T�ۊ�f��\JV�����?��Ĺi���}�H�
+�- 4�{A��C� ���%G��v���1	}e�|j$'��En�N=qv��� �	9@���g�;��%P{S׺6�AM�_t8�-*��*(O�	!hǷJ�#��L�P��)o9'��R>u��ٰ;tX�ǣ%�\ÅQ����T���D���IY
+��h��0�1\a�d<��V�Yz�L@��J⭲n�|���;H4F��p��=�g_�$}ӉM�Kί�4�r�&1:���W�H���gF��F��eS��*��e>l�a_�R��:8ssT��D�Qɲ�P���=4�� ����t�~Ӫ3VLw����Bg���䄨�=Β�HJ�pq���K�S�T���E!H0���{���k�*,�"f0�CYR�OR��T�ԗ�G�U�oU�P��uZ����!斓��*~\s�*\���$��F*%2�2S���k�?	1�w�/p��2?�c����؇����GV̏���T�E!wb	��c�Y�]��g�1�������'��+�[`��t�tW[�iK�J���Guc�	�ԕC"�eI+b|g#=�! ��� �Z���V�6ܡ�ɤS�0�qC�8�r����Ѿ1��b�T���"S��t�;Q�o�5�>%L�J����`
+Pԫ.ʖU��O7�R1��z��vC޷�;o��J_�8��&�<�3ԡ����s��/�C�E�X��L:t6��䯲=��N���~M�7���1�4<�t>�������I�>;�8_�{c�w'������$��i(?�s�5�w���b�P�\2�u)NM�%���:rV�y?�5%|7[p�]��S:��$%�H:�
+���>|�,����=�`{qo�[ý	�Q�L�T%dr�脏̝s���g�E��0nTI�{ɟj��J��c;�0l�^^���^�!�$eyуN��,���
+9IOX���~
+��Si	G�֠����9߻�p�ܚ�6�T�p�Tx�\@��#�+*�9PQ�:�~#�7��B�&`$��U��Z��	�	=���QR�-͖�)%kJFV���ʎ����η�/��xL�Zi~{��%�o���Ź����Z�%J��Dt��C���i
+�,�)d�P����YNǺ�a���H�f{�����qux�i�+�c�|�;~���*_��b�~���Z�V⸞�V'�P��~C�KW�Ӱ�V{��OhО�7�Ec��Ґ�N3���ꏾ��(�CwI$h�ҫ��[ƟJ_YT�F��i�z�;gM���b��c�UO��#�r��`�JO�����H�6�g+R�R>g]k>KR�XI)�!��BB�4GY��e���Hr$%&2O�����9��߶�[���+D��>�O޺���KG�e��k��=��f'�z��^P�d9�)i�2��۟��_�}�"��1)�/�\�x:�gR���eJ'$�S멯��Q�6��|�:�TV���'*z?f��/�?A�+��>3{�V�)KI�u#������up���U����T?Q�zӃR�R��x��|�����,s帅Ч�'�Z7�M�.�)�J�J@��~CO�9O�	�8����uR%,�����Qd�w*�H�(OX��'2B��:��	���{���:������d��%*R��@����7l�sn��t2�e�s�Fi?��`?�Ƥ�ʸKf�e	[�D2��'��|)�#�4�ܓ�g��ʦ��U���q��r��(>��u5ǜuz�%�������̳�Aܝ�$�yA�x�����C�Z`TD�;��<�&���)4��}��C��+�#��w��=�{��a�k�::�����'$�9���|]�Z��E�B��w��@$@�����8V�� :B������ԣ��#�4�b�AZk3	��Q!�ԧ�K?d��Αm�-Ć��U���?-<����3�+�Ct*r[����q������]Ö��ß�qQ����;ب�(5�����Ci��a��zm�T��ŦS�O��Ij:J�P��������䟦�[�ꧢ��φ)TR:dH�D��O����i�9�'��sKm]�Hx;�r����@�	�0#R��%.e
+�ԍ��⯞�W}hq����P�����z���HHJAQ��Z6�*:�
+2HJ5"�yc[+���3���l��%#$�I>�ൃ�?�O�;k��*���&9X�RZN�xwu@�#Ы���;íӈb	iKO5����0���0.R�G2v��ۓ��/�[d�;b���_6=J��9T�)ƛ)������k��R5Z���m��t��~��[���k���꺣���AQ���	e*p�9����|�̹!Ť�+W�#Ƹ>�v�C^r��k�s����8��B�X
+(B�$�����d�ەI��ĭ�Y��~*(��S��`{p�~I������jj��T�T�'%Rd)ß�謨����P'���5��-��n$t�A�ڀ��[�I��.~^�@´��)�X�'q�[����}4u���2��S���}���ʷV��uG��W����Z��%D����4�l5̺�Rb��f�T&�S�������V�b��D҉���>�O�(���E�0ڕ��}�������K�9l�/>A�R������P���P�II#�v:9��PhPH\5V)P)l)�0V��������>ڍ���Q��+��#�y�P}���Da]�H��ZyV?HO|��+��U���X���B;�}����,p��p��$O�)=}v���-U�̷�(�s.Cg����	�s����rUծ�WQ9�q����1w��K��2T}��a��1��+�\<u<�����K}��Wrn��VӲR^�PH3�}ub���c�m)�ڃ,�	?����R�nEB�Kj
+4>������>[c�@�W�s駖���^t����/��k���P}z��]!�q���
+���B�Iu!#���MZ\-s���[�\�\3�H<�gޗ7]`Y[;_�
+ҙ��1���S�|	#ߧ$�GU��o)J$���t����[����d�Y�N���a��n�GQ'�p��:jJ���Y���-q&(�Z�� @�$�I���q..�+v����$�!�Z�x�`3ƺ`g:��T�	��jCHYd���Rw�]�{�.��22�o�HQ �ӕ'�ur����v��l\��qԽS��r�̨~��U���.u��?�ŘǛz�A(o�I=6��(�����v�A(G���o�T�U9�5�V�)G���>���u�D]��.�c�e	>Z�ꓭ���'���%G�#]/]�v��r#S�`ժ���i��Ď?�$��%)�N}u��zL�yպ��T��$��շ��|���ld����{�=�q/[�n�K-C�T��0}'���+<�iu����'ri���q���)�~�W�A���@:C���S��������+�\4aI ��U#/9n�]lA��2����E��Qz�9��e� ��}���t�R]v��E*J�Z�0�G��]D��޳fX�hUXOUc���7
+d��Y����;��ޫ�R␚�iP�ƐDc�V�T����2���v�����ۏ��H� A���k�����(��% w�H�֐�U���V�uJRd7C��4GR\Sc��~@���>�hd�~eA�R]S�Y[�(�D��:�u(��=�bX�� ���JR����9U	sv�ˊZ��EG���[q���g�@:�T}8��f޴�3SLa^�V2�
+�>d���oC���Nn4Յ7�V�$t�+�`A��'9��#�������Ƌ��8�p��i^1)�+�Q�D���@ҟ��&�s���[�v�ƹ|Q��'�}3��C��H��1�IH#�:�y�5ؔ�`���Y'�M)B����OįmZԵ�GZz��%o-�9R� �Є��p5�+�5�Tt���z�us�]2�ι�<s���m���{wi4���fնK�eF��THm<� %$����Fr{jF���:��A��/"
+�*��ԢxkN��^��:Ue4�De4J�!kyԜ���R��ԥ?	�v�)o%IZ�p��d�}ղoUh+�(f�2%�B�����O��OS��e�$�՟�����9�r��P�a�\�ҙ����T�dI����m3*Z�pR$���%�6�
+A���=�N��^��)D���zo%S�AZ�R!��Q簦���GP�\|]�������5ww��_�%�.�I�Lݘ���⮟6�j<R�r@�p�����Z�lbiv.���i�$Sp]���U�[�����SimM�ˋm!ĥXS��zR����U�A)���a�X��YR�u�%I8) ���)�Wco���+���Y�����r�_[T�z��)�̠ˮ)JS�K!C�eUE�_/�K�Q,MS�4n%)W�ڃi�z��I4�D���[�)\����J���)$��Ț�ʥj�X�96�P~�5`�!µO�\L,��T��㖦<�v����h4�0���S���֞�)9���H�ƎU��,�=K���NK��*[����J*+$�ɢ�e:ub��J�DvuJc�b,fSԷ�Z�R��RIj@1���<���ݽ��w��L�T�}�S��z*��^��;>�m6����{n�s]C�sAy��L�O�i�km�%n��Y���-[�,�W��(��)�4�DR~T�ϖ��9"��y�I�f50�����/e�YDN��I���8�wSI|�=��t���cI�Mx��{2��POW��KP?<��M�K�JT���u"��!�4���M��+{�>m*����j3Ql��_���#�� ����Uf&�o==���:���a�ƽ!�sH��}mK�
+@BR�*3�i���D���y{T���>�.ĂF�m�u�u:� �A���>��~"�sR���;tn9W#�&��L�L����̰�h[qނ�Z#��7�H@��xjn�����L}֞n(��,*ٌ�1�$J���q/�L�6� ;($'�=����)���u�2ubT���vU��fS&S��|Ǥܒ	�!�e�Қq*��u��$%�!��9:������k�YPm:�-U��Vd���z�Ì��aP�Ȓ���W����J����?����y��=���SߝYl����\��]
+�}洊}&乓J�,�[a��L�3O�����.������ڧo��O�f*�hǭ�j�)Nu��%�WՁՔ��g�u��4&w�(�T�9�������ǲ��Ս�H�������۟��z4�$P]�	e�t�g�Z�*���~`�W�~YӤ3��6��h{�4���{R}�z��f�&�P�Ht���q,,��Y'�����W�ʙJ��*q#�~$'C_�RA��ЃPߺ�����_m�m%�CU�ը��bSF@X#�(�R
+I��#�jۧN�Y�6j5V���6�(d����� `���~p}tr��H.�Pr�O12�?/Y��1cJ�8!\k%.)]$'�V8ӹ���cx��Z��;qĆ̄E ��%�	N8�w���u/������f�7��l���T�j� ^Q��o��p?�ZR^C���2��B��h&�̳v��P9	�{S�y��q`��a����]�Kɵ��P\�G)�{��C���S��8���׊�	>B�yY^|��9\v��s���M�v�mK�%PE�$���tH˅�����uԟԔ�!c�����������j���+õk�R�ĳ��©�2ف�yk�2a�AP��q֜i�+[d����I��]V���:��G��0+u�v�T���E��*݊��;+�=RpP��u��(0�������$��Tr���R�����Y6����TWT��Uѫʨ�����t���yKyR���q姠E�5p��� �e��e>�k�8p@��\3�8��?��t�dR���I���^u�u�8`gsY���]c<gYμ+ղq���������#Y�η�^��9ƻ%dA��������[�2+Y�n����i[Ts"-�k�X�I�������8#�j'	{�$s���"����>��z���I��0ݻa��Y<�00=1��!���W�<0�N(�߹�֥����V�D�.�k�·Ć��͒?em�hP�J���# �>\v�޾���^��|s�:336�4�(:��|�q��S�򓢰x�Y��aE3� �]R��H������2�7x)�n�[��Z�u��^e����a���HJ~𜒑�@:���:����R6��Y��;�$�ޙ\[7qR؃��1��N6�n����t����M��4:$2��:2I!	'�)D�-g�(�}0�|$z�Z�u��M_}ˇK�&���l6�Vs�p	�#X��qێ��8ε9�m[k<c�_g�q�������c�-g<{��}�W���d�lSW�P\�H�zKiH�򓢐�8֠�|N�V�A�Y&ii7p�͵>��L�4��Sޞ�3�;�y�5ƍ}�V�U:�t�h�$��ǅ9m!y�p��t�<`c���u�`�RNc�OJFT�U�֥�T�(��NI֟4���}u��;ҫ��8�_G`>�_MjO8�z����?���1�zu����zk��ܜ�jN3��X�S��X'��i3J�P��;k=���J��Zg���i��*�Q%|a_�Y$��2�Mz���
