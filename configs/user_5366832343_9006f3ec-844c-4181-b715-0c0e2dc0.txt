@@ -1,0 +1,6 @@
+#profile-title: Привет
+#profile-update-interval: 1
+#subscription-userinfo: upload=0; download=0; total=536870912000; expire=1801227258
+#profile-web-page-url: Ноне
+#x-expire-days-total: 30
+#x-expire-ts: 1801227258
