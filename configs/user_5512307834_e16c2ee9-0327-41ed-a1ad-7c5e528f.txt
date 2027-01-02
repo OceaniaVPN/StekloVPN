@@ -2,3 +2,5 @@
 #profile-update-interval: 3
 #subscription-userinfo: upload=0; download=0; total=536870912000; expire=0
 #announce: ✨ Бесплатный VPN, подпишись @free_vpn123456
+
+vless://00000000-0000-0000-0000-000000000000@0.0.0.0:1?type=tcp&security=none#proxy
